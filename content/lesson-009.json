@@ -1,0 +1,218 @@
+{
+  "id": "lesson-009",
+  "title": "Vosotros and present tense",
+  "items": [
+    {
+      "id": "lesson-009-item-01",
+      "es": "yo hablo",
+      "en": "I speak",
+      "example_es": "Yo hablo inglés.",
+      "example_en": "I speak English."
+    },
+    {
+      "id": "lesson-009-item-02",
+      "es": "tú hablas",
+      "en": "you speak (singular informal)",
+      "example_es": "Tú hablas español.",
+      "example_en": "You speak Spanish."
+    },
+    {
+      "id": "lesson-009-item-03",
+      "es": "él habla",
+      "en": "he speaks",
+      "example_es": "Él habla despacio.",
+      "example_en": "He speaks slowly."
+    },
+    {
+      "id": "lesson-009-item-04",
+      "es": "nosotros hablamos",
+      "en": "we speak (male or mixed group)",
+      "example_es": "Nosotros hablamos en clase.",
+      "example_en": "We speak in class."
+    },
+    {
+      "id": "lesson-009-item-05",
+      "es": "vosotros habláis",
+      "en": "you speak (plural informal male or mixed group)",
+      "example_es": "Vosotros habláis muy rápido.",
+      "example_en": "You all speak very fast."
+    },
+    {
+      "id": "lesson-009-item-06",
+      "es": "ellas hablan",
+      "en": "they speak (female group)",
+      "example_es": "Ellas hablan francés.",
+      "example_en": "They speak French."
+    },
+    {
+      "id": "lesson-009-item-07",
+      "es": "yo como",
+      "en": "I eat",
+      "example_es": "Yo como en casa.",
+      "example_en": "I eat at home."
+    },
+    {
+      "id": "lesson-009-item-08",
+      "es": "tú comes",
+      "en": "you eat (singular informal)",
+      "example_es": "Tú comes aquí.",
+      "example_en": "You eat here."
+    },
+    {
+      "id": "lesson-009-item-09",
+      "es": "ella come",
+      "en": "she eats",
+      "example_es": "Ella come con Ana.",
+      "example_en": "She eats with Ana."
+    },
+    {
+      "id": "lesson-009-item-10",
+      "es": "nosotras comemos",
+      "en": "we eat (female group)",
+      "example_es": "Nosotras comemos juntas.",
+      "example_en": "We eat together."
+    },
+    {
+      "id": "lesson-009-item-11",
+      "es": "vosotras coméis",
+      "en": "you eat (plural informal female group)",
+      "example_es": "Vosotras coméis a las dos.",
+      "example_en": "You all eat at two."
+    },
+    {
+      "id": "lesson-009-item-12",
+      "es": "ellos comen",
+      "en": "they eat (male or mixed group)",
+      "example_es": "Ellos comen tarde.",
+      "example_en": "They eat late."
+    },
+    {
+      "id": "lesson-009-item-13",
+      "es": "vosotros vivís",
+      "en": "you live (plural informal)",
+      "example_es": "Vosotros vivís cerca.",
+      "example_en": "You all live nearby."
+    },
+    {
+      "id": "lesson-009-item-14",
+      "es": "vosotros sois",
+      "en": "you are (identity, plural informal)",
+      "example_es": "Vosotros sois estudiantes.",
+      "example_en": "You all are students."
+    },
+    {
+      "id": "lesson-009-item-15",
+      "es": "vosotros estáis",
+      "en": "you are (state/location, plural informal)",
+      "example_es": "Vosotros estáis en Madrid.",
+      "example_en": "You all are in Madrid."
+    },
+    {
+      "id": "lesson-009-item-16",
+      "es": "vosotros tenéis",
+      "en": "you have (plural informal)",
+      "example_es": "Vosotros tenéis clase hoy.",
+      "example_en": "You all have class today."
+    },
+    {
+      "id": "lesson-009-item-17",
+      "es": "vosotros vais",
+      "en": "you go (plural informal)",
+      "example_es": "Vosotros vais al centro.",
+      "example_en": "You all go to the centre."
+    },
+    {
+      "id": "lesson-009-item-18",
+      "es": "vosotros queréis",
+      "en": "you want (plural informal)",
+      "example_es": "Vosotros queréis agua.",
+      "example_en": "You all want water."
+    },
+    {
+      "id": "lesson-009-item-19",
+      "es": "vosotros podéis",
+      "en": "you can (plural informal)",
+      "example_es": "Vosotros podéis venir.",
+      "example_en": "You all can come."
+    },
+    {
+      "id": "lesson-009-item-20",
+      "es": "vosotros venís",
+      "en": "you come (plural informal)",
+      "example_es": "Vosotros venís mañana.",
+      "example_en": "You all are coming tomorrow."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "lesson-009-dialogue-01",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "¿Vosotros vivís aquí?",
+          "en": "Do you all live here?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, vivimos en este piso.",
+          "en": "Yes, we live in this flat."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Y tenéis clase hoy?",
+          "en": "And do you have class today?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, tenemos clase a las diez.",
+          "en": "Yes, we have class at ten."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Vais en metro?",
+          "en": "Are you going by underground?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "No, vamos andando.",
+          "en": "No, we are walking."
+        }
+      ]
+    },
+    {
+      "id": "lesson-009-dialogue-02",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "¿Vosotras coméis en casa?",
+          "en": "Do you all eat at home?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Hoy comemos en la universidad.",
+          "en": "Today we eat at the university."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Podéis venir luego?",
+          "en": "Can you all come later?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, podemos ir a las cinco.",
+          "en": "Yes, we can go at five."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Queréis tomar un café?",
+          "en": "Do you all want to have a coffee?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, queremos un café con leche.",
+          "en": "Yes, we want a coffee with milk."
+        }
+      ]
+    }
+  ]
+}

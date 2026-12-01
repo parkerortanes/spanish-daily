@@ -1,0 +1,218 @@
+{
+  "id": "lesson-002",
+  "title": "Metro and transit",
+  "items": [
+    {
+      "id": "lesson-002-item-01",
+      "es": "el metro",
+      "en": "the underground",
+      "example_es": "Voy en metro.",
+      "example_en": "I go by underground."
+    },
+    {
+      "id": "lesson-002-item-02",
+      "es": "el billete",
+      "en": "the ticket",
+      "example_es": "Tengo un billete.",
+      "example_en": "I have a ticket."
+    },
+    {
+      "id": "lesson-002-item-03",
+      "es": "la estación",
+      "en": "the station",
+      "example_es": "La estación está cerca.",
+      "example_en": "The station is nearby."
+    },
+    {
+      "id": "lesson-002-item-04",
+      "es": "la línea",
+      "en": "the line",
+      "example_es": "Es la línea dos.",
+      "example_en": "It is line two."
+    },
+    {
+      "id": "lesson-002-item-05",
+      "es": "el andén",
+      "en": "the platform",
+      "example_es": "Espero en el andén.",
+      "example_en": "I wait on the platform."
+    },
+    {
+      "id": "lesson-002-item-06",
+      "es": "el transbordo",
+      "en": "the transfer",
+      "example_es": "Hay un transbordo.",
+      "example_en": "There is a transfer."
+    },
+    {
+      "id": "lesson-002-item-07",
+      "es": "la salida",
+      "en": "the exit",
+      "example_es": "Busco la salida.",
+      "example_en": "I am looking for the exit."
+    },
+    {
+      "id": "lesson-002-item-08",
+      "es": "la entrada",
+      "en": "the entrance",
+      "example_es": "La entrada está aquí.",
+      "example_en": "The entrance is here."
+    },
+    {
+      "id": "lesson-002-item-09",
+      "es": "el autobús",
+      "en": "the bus",
+      "example_es": "El autobús llega ahora.",
+      "example_en": "The bus arrives now."
+    },
+    {
+      "id": "lesson-002-item-10",
+      "es": "la parada",
+      "en": "the stop",
+      "example_es": "Esta es mi parada.",
+      "example_en": "This is my stop."
+    },
+    {
+      "id": "lesson-002-item-11",
+      "es": "ida y vuelta",
+      "en": "return journey",
+      "example_es": "Quiero un billete de ida y vuelta.",
+      "example_en": "I want a return ticket."
+    },
+    {
+      "id": "lesson-002-item-12",
+      "es": "¿Dónde está el metro?",
+      "en": "Where is the underground?",
+      "example_es": "Perdona, ¿dónde está el metro?",
+      "example_en": "Excuse me, where is the underground?"
+    },
+    {
+      "id": "lesson-002-item-13",
+      "es": "¿Va a Sol?",
+      "en": "Does it go to Sol?",
+      "example_es": "¿Este tren va a Sol?",
+      "example_en": "Does this train go to Sol?"
+    },
+    {
+      "id": "lesson-002-item-14",
+      "es": "Tengo que bajar",
+      "en": "I have to get off",
+      "example_es": "Tengo que bajar aquí.",
+      "example_en": "I have to get off here."
+    },
+    {
+      "id": "lesson-002-item-15",
+      "es": "Está cerrado",
+      "en": "It is closed",
+      "example_es": "El andén está cerrado.",
+      "example_en": "The platform is closed."
+    },
+    {
+      "id": "lesson-002-item-16",
+      "es": "Está abierto",
+      "en": "It is open",
+      "example_es": "El metro está abierto.",
+      "example_en": "The underground is open."
+    },
+    {
+      "id": "lesson-002-item-17",
+      "es": "a la derecha",
+      "en": "to the right",
+      "example_es": "La salida está a la derecha.",
+      "example_en": "The exit is to the right."
+    },
+    {
+      "id": "lesson-002-item-18",
+      "es": "a la izquierda",
+      "en": "to the left",
+      "example_es": "El ascensor está a la izquierda.",
+      "example_en": "The lift is to the left."
+    },
+    {
+      "id": "lesson-002-item-19",
+      "es": "todo recto",
+      "en": "straight ahead",
+      "example_es": "Sigue todo recto.",
+      "example_en": "Keep going straight ahead."
+    },
+    {
+      "id": "lesson-002-item-20",
+      "es": "¿Cuánto tarda?",
+      "en": "How long does it take?",
+      "example_es": "¿Cuánto tarda el tren?",
+      "example_en": "How long does the train take?"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "lesson-002-dialogue-01",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "¿Este metro va a Sol?",
+          "en": "Does this underground train go to Sol?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, son dos paradas.",
+          "en": "Yes, it is two stops."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Necesito otro billete?",
+          "en": "Do I need another ticket?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "No, puedes usar este.",
+          "en": "No, you can use this one."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Dónde está el andén?",
+          "en": "Where is the platform?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Abajo, a la derecha.",
+          "en": "Downstairs, to the right."
+        }
+      ]
+    },
+    {
+      "id": "lesson-002-dialogue-02",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "Busco el autobús para la universidad.",
+          "en": "I am looking for the bus to the university."
+        },
+        {
+          "speaker": "Ana",
+          "es": "La parada está allí.",
+          "en": "The stop is over there."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Cuánto tarda en llegar?",
+          "en": "How long does it take to arrive?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Unos diez minutos.",
+          "en": "About ten minutes."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Puedo pagar con tarjeta aquí?",
+          "en": "Can I pay by card here?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Pregunta al conductor.",
+          "en": "Ask the driver."
+        }
+      ]
+    }
+  ]
+}

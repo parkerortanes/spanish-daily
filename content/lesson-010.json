@@ -1,0 +1,218 @@
+{
+  "id": "lesson-010",
+  "title": "University basics",
+  "items": [
+    {
+      "id": "lesson-010-item-01",
+      "es": "la universidad",
+      "en": "the university",
+      "example_es": "Estudio en la universidad.",
+      "example_en": "I study at the university."
+    },
+    {
+      "id": "lesson-010-item-02",
+      "es": "la clase",
+      "en": "the class",
+      "example_es": "La clase empieza ahora.",
+      "example_en": "The class starts now."
+    },
+    {
+      "id": "lesson-010-item-03",
+      "es": "la asignatura",
+      "en": "the subject",
+      "example_es": "Esta asignatura es interesante.",
+      "example_en": "This subject is interesting."
+    },
+    {
+      "id": "lesson-010-item-04",
+      "es": "el horario",
+      "en": "the timetable",
+      "example_es": "Miro mi horario.",
+      "example_en": "I look at my timetable."
+    },
+    {
+      "id": "lesson-010-item-05",
+      "es": "el aula",
+      "en": "the classroom",
+      "example_es": "El aula está en la primera planta.",
+      "example_en": "The classroom is on the first floor."
+    },
+    {
+      "id": "lesson-010-item-06",
+      "es": "la biblioteca",
+      "en": "the library",
+      "example_es": "Estudio en la biblioteca.",
+      "example_en": "I study in the library."
+    },
+    {
+      "id": "lesson-010-item-07",
+      "es": "el examen",
+      "en": "the exam",
+      "example_es": "El examen es mañana.",
+      "example_en": "The exam is tomorrow."
+    },
+    {
+      "id": "lesson-010-item-08",
+      "es": "los apuntes",
+      "en": "the notes",
+      "example_es": "Leo los apuntes.",
+      "example_en": "I read the notes."
+    },
+    {
+      "id": "lesson-010-item-09",
+      "es": "el trabajo en grupo",
+      "en": "the group assignment",
+      "example_es": "Tenemos un trabajo en grupo.",
+      "example_en": "We have a group assignment."
+    },
+    {
+      "id": "lesson-010-item-10",
+      "es": "la matrícula",
+      "en": "the registration",
+      "example_es": "Tengo un problema con la matrícula.",
+      "example_en": "I have a problem with registration."
+    },
+    {
+      "id": "lesson-010-item-11",
+      "es": "el profesor",
+      "en": "the teacher (male)",
+      "example_es": "El profesor habla despacio.",
+      "example_en": "The teacher speaks slowly."
+    },
+    {
+      "id": "lesson-010-item-12",
+      "es": "la profesora",
+      "en": "the teacher (female)",
+      "example_es": "La profesora explica bien.",
+      "example_en": "The teacher explains well."
+    },
+    {
+      "id": "lesson-010-item-13",
+      "es": "el despacho",
+      "en": "the office",
+      "example_es": "El despacho está arriba.",
+      "example_en": "The office is upstairs."
+    },
+    {
+      "id": "lesson-010-item-14",
+      "es": "la tutoría",
+      "en": "the tutorial; office hours",
+      "example_es": "Tengo una tutoría hoy.",
+      "example_en": "I have a tutorial today."
+    },
+    {
+      "id": "lesson-010-item-15",
+      "es": "la fecha de entrega",
+      "en": "the deadline",
+      "example_es": "La fecha de entrega es el lunes.",
+      "example_en": "The deadline is Monday."
+    },
+    {
+      "id": "lesson-010-item-16",
+      "es": "¿En qué aula?",
+      "en": "In which classroom?",
+      "example_es": "¿En qué aula tenemos clase?",
+      "example_en": "In which classroom do we have class?"
+    },
+    {
+      "id": "lesson-010-item-17",
+      "es": "No entiendo esta parte",
+      "en": "I do not understand this part",
+      "example_es": "Perdona, no entiendo esta parte.",
+      "example_en": "Excuse me, I do not understand this part."
+    },
+    {
+      "id": "lesson-010-item-18",
+      "es": "¿Puedes explicarlo otra vez?",
+      "en": "Can you explain it again?",
+      "example_es": "Es difícil, ¿puedes explicarlo otra vez?",
+      "example_en": "It is difficult, can you explain it again?"
+    },
+    {
+      "id": "lesson-010-item-19",
+      "es": "¿Me pasas los apuntes?",
+      "en": "Can you send me the notes?",
+      "example_es": "Hoy no voy a clase, ¿me pasas los apuntes?",
+      "example_en": "I am not going to class today, can you send me the notes?"
+    },
+    {
+      "id": "lesson-010-item-20",
+      "es": "¿Cuándo es el examen?",
+      "en": "When is the exam?",
+      "example_es": "¿Cuándo es el examen de finanzas?",
+      "example_en": "When is the finance exam?"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "lesson-010-dialogue-01",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "¿En qué aula tenemos clase?",
+          "en": "In which classroom do we have class?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "En la doce, arriba.",
+          "en": "In twelve, upstairs."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿A qué hora empieza?",
+          "en": "What time does it start?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "A las nueve y media.",
+          "en": "At half past nine."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Tienes los apuntes?",
+          "en": "Do you have the notes?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, los tengo aquí.",
+          "en": "Yes, I have them here."
+        }
+      ]
+    },
+    {
+      "id": "lesson-010-dialogue-02",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "No entiendo esta parte del trabajo.",
+          "en": "I do not understand this part of the assignment."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Podemos mirarla juntos.",
+          "en": "We can look at it together."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Cuándo es la fecha de entrega?",
+          "en": "When is the deadline?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "El viernes, antes de las cinco.",
+          "en": "Friday, before five."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Quedamos en la biblioteca?",
+          "en": "Shall we meet in the library?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, después de clase.",
+          "en": "Yes, after class."
+        }
+      ]
+    }
+  ]
+}

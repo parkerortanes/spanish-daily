@@ -1,0 +1,218 @@
+{
+  "id": "lesson-005",
+  "title": "Phone plan",
+  "items": [
+    {
+      "id": "lesson-005-item-01",
+      "es": "el móvil",
+      "en": "the mobile phone",
+      "example_es": "Mi móvil es nuevo.",
+      "example_en": "My mobile phone is new."
+    },
+    {
+      "id": "lesson-005-item-02",
+      "es": "la tarifa",
+      "en": "the plan",
+      "example_es": "Busco una tarifa barata.",
+      "example_en": "I am looking for a cheap plan."
+    },
+    {
+      "id": "lesson-005-item-03",
+      "es": "los datos",
+      "en": "the data",
+      "example_es": "No tengo datos.",
+      "example_en": "I have no data."
+    },
+    {
+      "id": "lesson-005-item-04",
+      "es": "la llamada",
+      "en": "the call",
+      "example_es": "La llamada es corta.",
+      "example_en": "The call is short."
+    },
+    {
+      "id": "lesson-005-item-05",
+      "es": "el mensaje",
+      "en": "the message",
+      "example_es": "Te mando un mensaje.",
+      "example_en": "I send you a message."
+    },
+    {
+      "id": "lesson-005-item-06",
+      "es": "la cobertura",
+      "en": "the signal coverage",
+      "example_es": "Aquí hay cobertura.",
+      "example_en": "There is signal coverage here."
+    },
+    {
+      "id": "lesson-005-item-07",
+      "es": "la tarjeta SIM",
+      "en": "the SIM card",
+      "example_es": "Necesito una tarjeta SIM.",
+      "example_en": "I need a SIM card."
+    },
+    {
+      "id": "lesson-005-item-08",
+      "es": "prepago",
+      "en": "pay as you go",
+      "example_es": "Prefiero prepago.",
+      "example_en": "I prefer pay as you go."
+    },
+    {
+      "id": "lesson-005-item-09",
+      "es": "la recarga",
+      "en": "the top-up",
+      "example_es": "Quiero una recarga.",
+      "example_en": "I want a top-up."
+    },
+    {
+      "id": "lesson-005-item-10",
+      "es": "el número de teléfono",
+      "en": "the phone number",
+      "example_es": "Este es mi número de teléfono.",
+      "example_en": "This is my phone number."
+    },
+    {
+      "id": "lesson-005-item-11",
+      "es": "los gigas",
+      "en": "the gigabytes",
+      "example_es": "¿Cuántos gigas incluye?",
+      "example_en": "How many gigabytes does it include?"
+    },
+    {
+      "id": "lesson-005-item-12",
+      "es": "la contraseña",
+      "en": "the password",
+      "example_es": "Escribo la contraseña.",
+      "example_en": "I type the password."
+    },
+    {
+      "id": "lesson-005-item-13",
+      "es": "el wifi",
+      "en": "the Wi-Fi",
+      "example_es": "El wifi es gratis.",
+      "example_en": "The Wi-Fi is free."
+    },
+    {
+      "id": "lesson-005-item-14",
+      "es": "sin permanencia",
+      "en": "without a minimum term",
+      "example_es": "Busco una tarifa sin permanencia.",
+      "example_en": "I am looking for a plan without a minimum term."
+    },
+    {
+      "id": "lesson-005-item-15",
+      "es": "al mes",
+      "en": "per month",
+      "example_es": "Son diez euros al mes.",
+      "example_en": "It is ten euros per month."
+    },
+    {
+      "id": "lesson-005-item-16",
+      "es": "No tengo internet",
+      "en": "I have no internet",
+      "example_es": "En el móvil no tengo internet.",
+      "example_en": "I have no internet on my phone."
+    },
+    {
+      "id": "lesson-005-item-17",
+      "es": "¿Incluye llamadas?",
+      "en": "Does it include calls?",
+      "example_es": "¿Esta tarifa incluye llamadas?",
+      "example_en": "Does this plan include calls?"
+    },
+    {
+      "id": "lesson-005-item-18",
+      "es": "Quiero conservar mi número",
+      "en": "I want to keep my number",
+      "example_es": "Cambio de tarifa y quiero conservar mi número.",
+      "example_en": "I am changing plans and want to keep my number."
+    },
+    {
+      "id": "lesson-005-item-19",
+      "es": "¿Cómo se activa?",
+      "en": "How is it activated?",
+      "example_es": "Esta SIM, ¿cómo se activa?",
+      "example_en": "How is this SIM activated?"
+    },
+    {
+      "id": "lesson-005-item-20",
+      "es": "Quiero darme de baja",
+      "en": "I want to cancel my service",
+      "example_es": "Ya no uso la línea y quiero darme de baja.",
+      "example_en": "I no longer use the line and want to cancel my service."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "lesson-005-dialogue-01",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "Busco una tarjeta de prepago.",
+          "en": "I am looking for a pay-as-you-go card."
+        },
+        {
+          "speaker": "Ana",
+          "es": "¿Necesitas muchos datos?",
+          "en": "Do you need a lot of data?"
+        },
+        {
+          "speaker": "Alex",
+          "es": "No, uso el wifi en casa.",
+          "en": "No, I use Wi-Fi at home."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Esta tarifa cuesta diez euros al mes.",
+          "en": "This plan costs ten euros per month."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Incluye llamadas?",
+          "en": "Does it include calls?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, mira las condiciones aquí.",
+          "en": "Yes, look at the terms here."
+        }
+      ]
+    },
+    {
+      "id": "lesson-005-dialogue-02",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "No tengo internet en el móvil.",
+          "en": "I have no internet on my phone."
+        },
+        {
+          "speaker": "Ana",
+          "es": "¿Tienes datos disponibles?",
+          "en": "Do you have data available?"
+        },
+        {
+          "speaker": "Alex",
+          "es": "Sí, tengo cinco gigas.",
+          "en": "Yes, I have five gigabytes."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Vamos a mirar los ajustes.",
+          "en": "Let us look at the settings."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Necesito otra tarjeta SIM?",
+          "en": "Do I need another SIM card?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Primero probamos con esta.",
+          "en": "First we try with this one."
+        }
+      ]
+    }
+  ]
+}

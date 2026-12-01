@@ -1,0 +1,152 @@
+[
+  {
+    "id": "placement-01",
+    "prompt": "How do you say hello?",
+    "options": [
+      "Hola",
+      "Adiós",
+      "Gracias"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "placement-02",
+    "prompt": "Which Spanish letter is silent in hola?",
+    "options": [
+      "l",
+      "h",
+      "a"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "placement-03",
+    "prompt": "What is tres?",
+    "options": [
+      "two",
+      "ten",
+      "three"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "placement-04",
+    "prompt": "What is diez?",
+    "options": [
+      "ten",
+      "six",
+      "one"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "placement-05",
+    "prompt": "What does gracias mean?",
+    "options": [
+      "please",
+      "thank you",
+      "goodbye"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "placement-06",
+    "prompt": "What is veinte?",
+    "options": [
+      "twelve",
+      "twenty",
+      "thirty"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "placement-07",
+    "prompt": "What does hoy mean?",
+    "options": [
+      "tomorrow",
+      "yesterday",
+      "today"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "placement-08",
+    "prompt": "Choose: I have water.",
+    "options": [
+      "Tengo agua.",
+      "Soy agua.",
+      "Voy agua."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "placement-09",
+    "prompt": "What does cerca mean?",
+    "options": [
+      "near",
+      "expensive",
+      "late"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "placement-10",
+    "prompt": "What does No entiendo mean?",
+    "options": [
+      "I am not coming",
+      "I do not understand",
+      "I do not have it"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "placement-11",
+    "prompt": "Choose: We live in Madrid.",
+    "options": [
+      "Viven en Madrid.",
+      "Vivo en Madrid.",
+      "Vivimos en Madrid."
+    ],
+    "correct": 2
+  },
+  {
+    "id": "placement-12",
+    "prompt": "What does ¿Cuánto cuesta? ask?",
+    "options": [
+      "the time",
+      "the price",
+      "the location"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "placement-13",
+    "prompt": "Choose: You all have class (informal Spain).",
+    "options": [
+      "Vosotros tenéis clase.",
+      "Vosotros tengo clase.",
+      "Vosotros tiene clase."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "placement-14",
+    "prompt": "What does ¿Te apetece un café? mean?",
+    "options": [
+      "Do you fancy a coffee?",
+      "Do you sell coffee?",
+      "Where is my coffee?"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "placement-15",
+    "prompt": "Choose: They can come tomorrow.",
+    "options": [
+      "Puedo venir mañana.",
+      "Pueden venir mañana.",
+      "Podemos venir mañana."
+    ],
+    "correct": 1
+  }
+]

@@ -1,0 +1,218 @@
+{
+  "id": "lesson-007",
+  "title": "Nightlife and bars",
+  "items": [
+    {
+      "id": "lesson-007-item-01",
+      "es": "una caña",
+      "en": "a small draught beer",
+      "example_es": "Quiero una caña, por favor.",
+      "example_en": "I would like a small draught beer, please."
+    },
+    {
+      "id": "lesson-007-item-02",
+      "es": "una tapa",
+      "en": "a small snack",
+      "example_es": "Pedimos una tapa.",
+      "example_en": "We order a small snack."
+    },
+    {
+      "id": "lesson-007-item-03",
+      "es": "una ración",
+      "en": "a sharing portion",
+      "example_es": "Una ración para todos.",
+      "example_en": "A sharing portion for everyone."
+    },
+    {
+      "id": "lesson-007-item-04",
+      "es": "la barra",
+      "en": "the bar counter",
+      "example_es": "Estamos en la barra.",
+      "example_en": "We are at the bar counter."
+    },
+    {
+      "id": "lesson-007-item-05",
+      "es": "la terraza",
+      "en": "the outdoor seating area",
+      "example_es": "Hay sitio en la terraza.",
+      "example_en": "There is space outside."
+    },
+    {
+      "id": "lesson-007-item-06",
+      "es": "la discoteca",
+      "en": "the nightclub",
+      "example_es": "La discoteca está lejos.",
+      "example_en": "The nightclub is far away."
+    },
+    {
+      "id": "lesson-007-item-07",
+      "es": "la música",
+      "en": "the music",
+      "example_es": "La música está muy alta.",
+      "example_en": "The music is very loud."
+    },
+    {
+      "id": "lesson-007-item-08",
+      "es": "la noche",
+      "en": "the night",
+      "example_es": "La noche es larga.",
+      "example_en": "The night is long."
+    },
+    {
+      "id": "lesson-007-item-09",
+      "es": "sin alcohol",
+      "en": "alcohol-free",
+      "example_es": "Una cerveza sin alcohol.",
+      "example_en": "An alcohol-free beer."
+    },
+    {
+      "id": "lesson-007-item-10",
+      "es": "un vaso de agua",
+      "en": "a glass of water",
+      "example_es": "¿Me pones un vaso de agua?",
+      "example_en": "Can I have a glass of water?"
+    },
+    {
+      "id": "lesson-007-item-11",
+      "es": "¿Quedamos a las ocho?",
+      "en": "Shall we meet at eight?",
+      "example_es": "¿Quedamos a las ocho en Sol?",
+      "example_en": "Shall we meet at eight in Sol?"
+    },
+    {
+      "id": "lesson-007-item-12",
+      "es": "¿Dónde quedamos?",
+      "en": "Where shall we meet?",
+      "example_es": "Esta noche, ¿dónde quedamos?",
+      "example_en": "Where shall we meet tonight?"
+    },
+    {
+      "id": "lesson-007-item-13",
+      "es": "Voy con amigos",
+      "en": "I am going with friends",
+      "example_es": "Voy con amigos al centro.",
+      "example_en": "I am going to the centre with friends."
+    },
+    {
+      "id": "lesson-007-item-14",
+      "es": "¿Hay sitio?",
+      "en": "Is there space?",
+      "example_es": "Para cuatro, ¿hay sitio?",
+      "example_en": "Is there space for four?"
+    },
+    {
+      "id": "lesson-007-item-15",
+      "es": "Otra ronda",
+      "en": "Another round",
+      "example_es": "Pedimos otra ronda.",
+      "example_en": "We order another round."
+    },
+    {
+      "id": "lesson-007-item-16",
+      "es": "Por separado",
+      "en": "Separately",
+      "example_es": "Pagamos por separado.",
+      "example_en": "We pay separately."
+    },
+    {
+      "id": "lesson-007-item-17",
+      "es": "Me voy a casa",
+      "en": "I am going home",
+      "example_es": "Estoy cansado, me voy a casa.",
+      "example_en": "I am tired, I am going home."
+    },
+    {
+      "id": "lesson-007-item-18",
+      "es": "¿Volvemos juntos?",
+      "en": "Shall we go back together?",
+      "example_es": "Es tarde, ¿volvemos juntos?",
+      "example_en": "It is late, shall we go back together?"
+    },
+    {
+      "id": "lesson-007-item-19",
+      "es": "No quiero más",
+      "en": "I do not want any more",
+      "example_es": "Gracias, no quiero más.",
+      "example_en": "Thank you, I do not want any more."
+    },
+    {
+      "id": "lesson-007-item-20",
+      "es": "¿A qué hora cierra?",
+      "en": "What time does it close?",
+      "example_es": "¿A qué hora cierra este bar?",
+      "example_en": "What time does this bar close?"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "lesson-007-dialogue-01",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "¿Dónde quedamos esta noche?",
+          "en": "Where shall we meet tonight?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "En Sol, a las ocho.",
+          "en": "In Sol, at eight."
+        },
+        {
+          "speaker": "Alex",
+          "es": "Voy con dos amigos.",
+          "en": "I am going with two friends."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Perfecto, hay una terraza cerca.",
+          "en": "Perfect, there is an outdoor seating area nearby."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Podemos cenar allí?",
+          "en": "Can we have dinner there?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, tienen raciones.",
+          "en": "Yes, they have sharing portions."
+        }
+      ]
+    },
+    {
+      "id": "lesson-007-dialogue-02",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "¿Qué vais a tomar?",
+          "en": "What are you all having?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Una caña y una cerveza sin alcohol.",
+          "en": "A small draught beer and an alcohol-free beer."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Algo de comer?",
+          "en": "Anything to eat?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Una ración de patatas, por favor.",
+          "en": "A portion of potatoes, please."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Pagáis juntos?",
+          "en": "Are you paying together?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "No, por separado, gracias.",
+          "en": "No, separately, thanks."
+        }
+      ]
+    }
+  ]
+}

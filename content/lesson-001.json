@@ -1,0 +1,185 @@
+{
+  "id": "lesson-001",
+  "title": "Greetings and a Madrid café",
+  "items": [
+    {
+      "id": "word-00088"
+    },
+    {
+      "id": "lesson-001-item-02",
+      "es": "Buenos días",
+      "en": "Good morning",
+      "example_es": "Buenos días, ¿hay una mesa libre?",
+      "example_en": "Good morning, is there a free table?"
+    },
+    {
+      "id": "lesson-001-item-03",
+      "es": "Buenas tardes",
+      "en": "Good afternoon",
+      "example_es": "Buenas tardes, quiero un café.",
+      "example_en": "Good afternoon, I want a coffee."
+    },
+    {
+      "id": "lesson-001-item-04",
+      "es": "¿Qué tal?",
+      "en": "How is it going?",
+      "example_es": "Hola, ¿qué tal?",
+      "example_en": "Hello, how is it going?"
+    },
+    {
+      "id": "lesson-001-item-05",
+      "es": "Me llamo Alex",
+      "en": "My name is Alex",
+      "example_es": "Hola, me llamo Alex.",
+      "example_en": "Hello, my name is Alex."
+    },
+    {
+      "id": "lesson-001-item-06",
+      "es": "Soy estudiante",
+      "en": "I am a student",
+      "example_es": "Soy estudiante en Madrid.",
+      "example_en": "I am a student in Madrid."
+    },
+    {
+      "id": "lesson-001-item-07",
+      "es": "Mucho gusto",
+      "en": "Nice to meet you",
+      "example_es": "Mucho gusto, Ana.",
+      "example_en": "Nice to meet you, Ana."
+    },
+    {
+      "id": "lesson-001-item-08",
+      "es": "Por favor",
+      "en": "Please",
+      "example_es": "Un vaso de agua, por favor.",
+      "example_en": "A glass of water, please."
+    },
+    {
+      "id": "word-00070"
+    },
+    {
+      "id": "lesson-001-item-10",
+      "es": "De nada",
+      "en": "You're welcome",
+      "example_es": "De nada, hasta luego.",
+      "example_en": "You're welcome, see you later."
+    },
+    {
+      "id": "lesson-001-item-11",
+      "es": "Perdona",
+      "en": "Excuse me (informal singular)",
+      "example_es": "Perdona, ¿está libre esta mesa?",
+      "example_en": "Excuse me, is this table free?"
+    },
+    {
+      "id": "lesson-001-item-12",
+      "es": "¿Me pones un café?",
+      "en": "Can I have a coffee? (informal singular)",
+      "example_es": "Hola, ¿me pones un café, por favor?",
+      "example_en": "Hello, can I have a coffee, please?"
+    },
+    {
+      "id": "lesson-001-item-13",
+      "es": "Con leche",
+      "en": "With milk",
+      "example_es": "Quiero un café con leche.",
+      "example_en": "I want a coffee with milk."
+    },
+    {
+      "id": "lesson-001-item-14",
+      "es": "Sin azúcar",
+      "en": "Without sugar",
+      "example_es": "Para mí, un café sin azúcar.",
+      "example_en": "For me, a coffee without sugar."
+    },
+    {
+      "id": "lesson-001-item-15",
+      "es": "Para tomar aquí",
+      "en": "To have here",
+      "example_es": "Un café para tomar aquí, por favor.",
+      "example_en": "A coffee to have here, please."
+    },
+    {
+      "id": "lesson-001-item-16",
+      "es": "Para llevar",
+      "en": "To take away",
+      "example_es": "Un café para llevar, por favor.",
+      "example_en": "A coffee to take away, please."
+    },
+    {
+      "id": "lesson-001-item-17",
+      "es": "La cuenta, por favor",
+      "en": "The bill, please",
+      "example_es": "Perdona, la cuenta, por favor.",
+      "example_en": "Excuse me, the bill, please."
+    },
+    {
+      "id": "lesson-001-item-18",
+      "es": "¿Puedo pagar con tarjeta?",
+      "en": "Can I pay by card?",
+      "example_es": "Perdona, ¿puedo pagar con tarjeta?",
+      "example_en": "Excuse me, can I pay by card?"
+    },
+    {
+      "id": "lesson-001-item-19",
+      "es": "¿Vosotros qué queréis?",
+      "en": "What do you all want? (informal plural)",
+      "example_es": "Yo quiero café, ¿vosotros qué queréis?",
+      "example_en": "I want coffee; what do you all want?"
+    },
+    {
+      "id": "lesson-001-item-20",
+      "es": "Hasta luego",
+      "en": "See you later",
+      "example_es": "Gracias, hasta luego.",
+      "example_en": "Thank you, see you later."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "lesson-001-dialogue-01",
+      "lines": [
+        {
+          "speaker": "Camarero",
+          "es": "Buenos días, ¿qué quieres tomar?",
+          "en": "Good morning, what would you like to drink?"
+        },
+        {
+          "speaker": "Alex",
+          "es": "Hola, ¿me pones un café con leche, por favor?",
+          "en": "Hello, can I have a coffee with milk, please?"
+        },
+        {
+          "speaker": "Camarero",
+          "es": "Claro. ¿Para tomar aquí o para llevar?",
+          "en": "Of course. To have here or to take away?"
+        },
+        {
+          "speaker": "Alex",
+          "es": "Para tomar aquí, sin azúcar.",
+          "en": "To have here, without sugar."
+        },
+        {
+          "speaker": "Camarero",
+          "es": "Aquí tienes. Son dos euros.",
+          "en": "Here you are. That is two euros."
+        },
+        {
+          "speaker": "Alex",
+          "es": "Gracias. ¿Puedo pagar con tarjeta?",
+          "en": "Thank you. Can I pay by card?"
+        },
+        {
+          "speaker": "Camarero",
+          "es": "Sí, claro.",
+          "en": "Yes, of course."
+        },
+        {
+          "speaker": "Alex",
+          "es": "Gracias, hasta luego.",
+          "en": "Thank you, see you later."
+        }
+      ]
+    }
+  ]
+}

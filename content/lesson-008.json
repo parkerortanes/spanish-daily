@@ -1,0 +1,214 @@
+{
+  "id": "lesson-008",
+  "title": "Madrid slang",
+  "items": [
+    {
+      "id": "lesson-008-item-01",
+      "es": "tío",
+      "en": "mate; guy (informal)",
+      "example_es": "Hola, tío, ¿qué tal?",
+      "example_en": "Hi, mate, how is it going?"
+    },
+    {
+      "id": "lesson-008-item-02",
+      "es": "tía",
+      "en": "mate; woman (informal)",
+      "example_es": "Gracias, tía, me ayudas mucho.",
+      "example_en": "Thanks, mate, you help me a lot."
+    },
+    {
+      "id": "word-00176"
+    },
+    {
+      "id": "lesson-008-item-04",
+      "es": "guay",
+      "en": "cool",
+      "example_es": "Tu piso es muy guay.",
+      "example_en": "Your flat is really cool."
+    },
+    {
+      "id": "lesson-008-item-05",
+      "es": "flipar",
+      "en": "to be amazed (informal)",
+      "example_es": "Vas a flipar con este sitio.",
+      "example_en": "You are going to be amazed by this place."
+    },
+    {
+      "id": "lesson-008-item-06",
+      "es": "¿Qué pasa?",
+      "en": "What is up? (informal greeting)",
+      "example_es": "Hola, ¿qué pasa?",
+      "example_en": "Hi, what is up?"
+    },
+    {
+      "id": "lesson-008-item-07",
+      "es": "molar",
+      "en": "to be cool; to like (informal)",
+      "example_es": "Este bar me mola.",
+      "example_en": "I like this bar."
+    },
+    {
+      "id": "lesson-008-item-08",
+      "es": "Me mola",
+      "en": "I like it (informal)",
+      "example_es": "Me mola esta canción.",
+      "example_en": "I like this song."
+    },
+    {
+      "id": "lesson-008-item-09",
+      "es": "Qué chulo",
+      "en": "How cool",
+      "example_es": "¡Qué chulo es tu barrio!",
+      "example_en": "Your neighbourhood is so cool!"
+    },
+    {
+      "id": "lesson-008-item-10",
+      "es": "Venga",
+      "en": "Come on; OK then",
+      "example_es": "Venga, vamos al metro.",
+      "example_en": "Come on, let us go to the underground."
+    },
+    {
+      "id": "lesson-008-item-11",
+      "es": "Qué va",
+      "en": "No way; not at all",
+      "example_es": "¿Es caro? ¡Qué va!",
+      "example_en": "Is it expensive? Not at all!"
+    },
+    {
+      "id": "lesson-008-item-12",
+      "es": "Ni idea",
+      "en": "No idea",
+      "example_es": "No sé dónde está, ni idea.",
+      "example_en": "I do not know where it is, no idea."
+    },
+    {
+      "id": "lesson-008-item-13",
+      "es": "un montón",
+      "en": "loads; a lot",
+      "example_es": "Estudio un montón.",
+      "example_en": "I study a lot."
+    },
+    {
+      "id": "lesson-008-item-14",
+      "es": "curro",
+      "en": "work; job (informal)",
+      "example_es": "Hoy tengo mucho curro.",
+      "example_en": "Today I have a lot of work."
+    },
+    {
+      "id": "lesson-008-item-15",
+      "es": "colega",
+      "en": "mate; friend (informal)",
+      "example_es": "Voy con un colega de clase.",
+      "example_en": "I am going with a mate from class."
+    },
+    {
+      "id": "lesson-008-item-16",
+      "es": "quedar",
+      "en": "to meet up",
+      "example_es": "Podemos quedar mañana.",
+      "example_en": "We can meet up tomorrow."
+    },
+    {
+      "id": "lesson-008-item-17",
+      "es": "De buen rollo",
+      "en": "In a friendly way",
+      "example_es": "Lo digo de buen rollo.",
+      "example_en": "I say it in a friendly way."
+    },
+    {
+      "id": "lesson-008-item-18",
+      "es": "Qué lío",
+      "en": "What a mess",
+      "example_es": "¡Qué lío de horarios!",
+      "example_en": "What a mess these timetables are!"
+    },
+    {
+      "id": "lesson-008-item-19",
+      "es": "Estoy hecho polvo",
+      "en": "I am exhausted (male speaker)",
+      "example_es": "Después de clase estoy hecho polvo.",
+      "example_en": "After class I am exhausted."
+    },
+    {
+      "id": "lesson-008-item-20",
+      "es": "Estoy hecha polvo",
+      "en": "I am exhausted (female speaker)",
+      "example_es": "Hoy estoy hecha polvo.",
+      "example_en": "Today I am exhausted."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "lesson-008-dialogue-01",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "¿Qué pasa, tío?",
+          "en": "What is up, mate?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Nada, voy a clase.",
+          "en": "Nothing much, I am going to class."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Quedamos luego?",
+          "en": "Shall we meet later?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Vale, hay un sitio muy guay.",
+          "en": "OK, there is a really cool place."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Está cerca?",
+          "en": "Is it nearby?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, al lado del metro.",
+          "en": "Yes, next to the underground."
+        }
+      ]
+    },
+    {
+      "id": "lesson-008-dialogue-02",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "¿Te mola este barrio?",
+          "en": "Do you like this neighbourhood?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, un montón.",
+          "en": "Yes, a lot."
+        },
+        {
+          "speaker": "Alex",
+          "es": "Mi colega vive aquí.",
+          "en": "My mate lives here."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Qué guay. ¿Vamos a verle?",
+          "en": "How cool. Shall we go and see him?"
+        },
+        {
+          "speaker": "Alex",
+          "es": "Hoy tiene mucho curro.",
+          "en": "Today he has a lot of work."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Vale, otro día.",
+          "en": "OK, another day."
+        }
+      ]
+    }
+  ]
+}

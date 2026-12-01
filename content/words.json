@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "word-00001",
+    "es": "de",
+    "en": "of",
+    "pos": "preposition",
+    "rank": 1,
+    "example_es": "Soy de Madrid.",
+    "example_en": "I am from Madrid."
+  },
+  {
+    "id": "word-00002",
+    "es": "que",
+    "en": "that",
+    "pos": "conjunction",
+    "rank": 2,
+    "example_es": "Creo que viene.",
+    "example_en": "I think she is coming."
+  },
+  {
+    "id": "word-00003",
+    "es": "no",
+    "en": "not",
+    "pos": "adverb",
+    "rank": 3,
+    "example_es": "No tengo coche.",
+    "example_en": "I do not have a car."
+  },
+  {
+    "id": "word-00004",
+    "es": "a",
+    "en": "to",
+    "pos": "preposition",
+    "rank": 4,
+    "example_es": "Voy a clase.",
+    "example_en": "I am going to class."
+  },
+  {
+    "id": "word-00005",
+    "es": "la",
+    "en": "the",
+    "pos": "article",
+    "rank": 5,
+    "example_es": "La mesa está libre.",
+    "example_en": "The table is free."
+  },
+  {
+    "id": "word-00006",
+    "es": "el",
+    "en": "the",
+    "pos": "article",
+    "rank": 6,
+    "example_es": "El bar está cerca.",
+    "example_en": "The bar is nearby."
+  },
+  {
+    "id": "word-00007",
+    "es": "y",
+    "en": "and",
+    "pos": "conjunction",
+    "rank": 7,
+    "example_es": "Quiero pan y agua.",
+    "example_en": "I want bread and water."
+  },
+  {
+    "id": "word-00008",
+    "es": "es",
+    "en": "is",
+    "pos": "verb",
+    "rank": 8,
+    "example_es": "Es mi amigo.",
+    "example_en": "He is my friend."
+  },
+  {
+    "id": "word-00009",
+    "es": "en",
+    "en": "in",
+    "pos": "preposition",
+    "rank": 9,
+    "example_es": "Vivo en Madrid.",
+    "example_en": "I live in Madrid."
+  },
+  {
+    "id": "word-00010",
+    "es": "lo",
+    "en": "it",
+    "pos": "pronoun",
+    "rank": 10,
+    "example_es": "Lo veo bien.",
+    "example_en": "I see it clearly."
+  },
+  {
+    "id": "word-00011",
+    "es": "un",
+    "en": "a",
+    "pos": "article",
+    "rank": 11,
+    "example_es": "Quiero un café.",
+    "example_en": "I want a coffee."
+  },
+  {
+    "id": "word-00012",
+    "es": "por",
+    "en": "through",
+    "pos": "preposition",
+    "rank": 12,
+    "example_es": "Paseo por el parque.",
+    "example_en": "I walk through the park."
+  },
+  {
+    "id": "word-00013",
+    "es": "qué",
+    "en": "what",
+    "pos": "pronoun",
+    "rank": 13,
+    "example_es": "¿Qué quieres?",
+    "example_en": "What do you want?"
+  },
+  {
+    "id": "word-00014",
+    "es": "me",
+    "en": "me",
+    "pos": "pronoun",
+    "rank": 14,
+    "example_es": "Me llamo Ana.",
+    "example_en": "My name is Ana."
+  },
+  {
+    "id": "word-00015",
+    "es": "una",
+    "en": "a",
+    "pos": "article",
+    "rank": 15,
+    "example_es": "Tengo una pregunta.",
+    "example_en": "I have a question."
+  },
+  {
+    "id": "word-00016",
+    "es": "los",
+    "en": "the",
+    "pos": "article",
+    "rank": 16,
+    "example_es": "Los libros están aquí.",
+    "example_en": "The books are here."
+  },
+  {
+    "id": "word-00017",
+    "es": "se",
+    "en": "reflexive pronoun",
+    "pos": "pronoun",
+    "rank": 17,
+    "example_es": "Se llama Luis.",
+    "example_en": "His name is Luis."
+  },
+  {
+    "id": "word-00018",
+    "es": "te",
+    "en": "you (object)",
+    "pos": "pronoun",
+    "rank": 18,
+    "example_es": "Te espero aquí.",
+    "example_en": "I will wait for you here."
+  },
+  {
+    "id": "word-00019",
+    "es": "con",
+    "en": "with",
+    "pos": "preposition",
+    "rank": 19,
+    "example_es": "Voy con Ana.",
+    "example_en": "I am going with Ana."
+  },
+  {
+    "id": "word-00020",
+    "es": "para",
+    "en": "for",
+    "pos": "preposition",
+    "rank": 20,
+    "example_es": "Esto es para ti.",
+    "example_en": "This is for you."
+  },
+  {
+    "id": "word-00021",
+    "es": "está",
+    "en": "is (state/location)",
+    "pos": "verb",
+    "rank": 21,
+    "example_es": "El bar está cerca.",
+    "example_en": "The bar is nearby."
+  },
+  {
+    "id": "word-00022",
+    "es": "mi",
+    "en": "my",
+    "pos": "determiner",
+    "rank": 22,
+    "example_es": "Mi casa es pequeña.",
+    "example_en": "My house is small."
+  },
+  {
+    "id": "word-00023",
+    "es": "pero",
+    "en": "but",
+    "pos": "conjunction",
+    "rank": 23,
+    "example_es": "Quiero ir, pero trabajo.",
+    "example_en": "I want to go, but I am working."
+  },
+  {
+    "id": "word-00024",
+    "es": "sí",
+    "en": "yes",
+    "pos": "adverb",
+    "rank": 24,
+    "example_es": "Sí, quiero agua.",
+    "example_en": "Yes, I want water."
+  },
+  {
+    "id": "word-00025",
+    "es": "si",
+    "en": "if",
+    "pos": "conjunction",
+    "rank": 25,
+    "example_es": "Si llueve, me quedo.",
+    "example_en": "If it rains, I will stay."
+  },
+  {
+    "id": "word-00026",
+    "es": "bien",
+    "en": "well",
+    "pos": "adverb",
+    "rank": 26,
+    "example_es": "Estoy bien.",
+    "example_en": "I am well."
+  },
+  {
+    "id": "word-00027",
+    "es": "eso",
+    "en": "that",
+    "pos": "pronoun",
+    "rank": 27,
+    "example_es": "Eso es fácil.",
+    "example_en": "That is easy."
+  },
+  {
+    "id": "word-00028",
+    "es": "su",
+    "en": "his; her; your (formal)",
+    "pos": "determiner",
+    "rank": 28,
+    "example_es": "Su nombre es Ana.",
+    "example_en": "Her name is Ana."
+  },
+  {
+    "id": "word-00029",
+    "es": "las",
+    "en": "the",
+    "pos": "article",
+    "rank": 29,
+    "example_es": "Las mesas están fuera.",
+    "example_en": "The tables are outside."
+  },
+  {
+    "id": "word-00030",
+    "es": "yo",
+    "en": "I",
+    "pos": "pronoun",
+    "rank": 30,
+    "example_es": "Yo vivo aquí.",
+    "example_en": "I live here."
+  },
+  {
+    "id": "word-00031",
+    "es": "del",
+    "en": "of the; from the",
+    "pos": "contraction",
+    "rank": 31,
+    "example_es": "Vengo del mercado.",
+    "example_en": "I am coming from the market."
+  },
+  {
+    "id": "word-00032",
+    "es": "como",
+    "en": "as; like",
+    "pos": "preposition",
+    "rank": 32,
+    "example_es": "Trabajo como camarero.",
+    "example_en": "I work as a waiter."
+  },
+  {
+    "id": "word-00033",
+    "es": "aquí",
+    "en": "here",
+    "pos": "adverb",
+    "rank": 33,
+    "example_es": "La parada está aquí.",
+    "example_en": "The stop is here."
+  },
+  {
+    "id": "word-00034",
+    "es": "tu",
+    "en": "your (singular)",
+    "pos": "determiner",
+    "rank": 34,
+    "example_es": "¿Es tu mochila?",
+    "example_en": "Is this your backpack?"
+  },
+  {
+    "id": "word-00035",
+    "es": "al",
+    "en": "to the",
+    "pos": "contraction",
+    "rank": 35,
+    "example_es": "Voy al banco.",
+    "example_en": "I am going to the bank."
+  },
+  {
+    "id": "word-00036",
+    "es": "más",
+    "en": "more",
+    "pos": "adverb",
+    "rank": 36,
+    "example_es": "Quiero más pan.",
+    "example_en": "I want more bread."
+  },
+  {
+    "id": "word-00037",
+    "es": "le",
+    "en": "to him; to her",
+    "pos": "pronoun",
+    "rank": 37,
+    "example_es": "Le doy el libro a Ana.",
+    "example_en": "I give Ana the book."
+  },
+  {
+    "id": "word-00038",
+    "es": "esto",
+    "en": "this",
+    "pos": "pronoun",
+    "rank": 38,
+    "example_es": "Esto es pan.",
+    "example_en": "This is bread."
+  },
+  {
+    "id": "word-00039",
+    "es": "todo",
+    "en": "everything",
+    "pos": "pronoun",
+    "rank": 39,
+    "example_es": "Todo está listo.",
+    "example_en": "Everything is ready."
+  },
+  {
+    "id": "word-00040",
+    "es": "ya",
+    "en": "already; now",
+    "pos": "adverb",
+    "rank": 40,
+    "example_es": "Ya estoy aquí.",
+    "example_en": "I am here now."
+  },
+  {
+    "id": "word-00041",
+    "es": "estoy",
+    "en": "I am",
+    "pos": "verb",
+    "rank": 41,
+    "example_es": "Estoy en casa.",
+    "example_en": "I am at home."
+  },
+  {
+    "id": "word-00042",
+    "es": "ahora",
+    "en": "now",
+    "pos": "adverb",
+    "rank": 42,
+    "example_es": "Ahora voy.",
+    "example_en": "I am coming now."
+  },
+  {
+    "id": "word-00043",
+    "es": "muy",
+    "en": "very",
+    "pos": "adverb",
+    "rank": 43,
+    "example_es": "Es muy fácil.",
+    "example_en": "It is very easy."
+  },
+  {
+    "id": "word-00044",
+    "es": "ha",
+    "en": "has (auxiliary)",
+    "pos": "verb",
+    "rank": 44,
+    "example_es": "Ana ha llegado.",
+    "example_en": "Ana has arrived."
+  },
+  {
+    "id": "word-00045",
+    "es": "esta",
+    "en": "this",
+    "pos": "determiner",
+    "rank": 45,
+    "example_es": "Esta mesa está libre.",
+    "example_en": "This table is free."
+  },
+  {
+    "id": "word-00046",
+    "es": "así",
+    "en": "like this",
+    "pos": "adverb",
+    "rank": 46,
+    "example_es": "Se hace así.",
+    "example_en": "You do it like this."
+  },
+  {
+    "id": "word-00047",
+    "es": "vamos",
+    "en": "we go; let's go",
+    "pos": "verb",
+    "rank": 47,
+    "example_es": "Vamos al centro.",
+    "example_en": "Let's go to the centre."
+  },
+  {
+    "id": "word-00048",
+    "es": "algo",
+    "en": "something",
+    "pos": "pronoun",
+    "rank": 48,
+    "example_es": "Quiero comer algo.",
+    "example_en": "I want to eat something."
+  },
+  {
+    "id": "word-00049",
+    "es": "hay",
+    "en": "there is; there are",
+    "pos": "verb",
+    "rank": 49,
+    "example_es": "Hay una mesa libre.",
+    "example_en": "There is a free table."
+  },
+  {
+    "id": "word-00050",
+    "es": "bueno",
+    "en": "good",
+    "pos": "adjective",
+    "rank": 50,
+    "example_es": "El pan está bueno.",
+    "example_en": "The bread tastes good."
+  },
+  {
+    "id": "word-00051",
+    "es": "tengo",
+    "en": "I have",
+    "pos": "verb",
+    "rank": 51,
+    "example_es": "Tengo dos euros.",
+    "example_en": "I have two euros."
+  },
+  {
+    "id": "word-00052",
+    "es": "él",
+    "en": "he",
+    "pos": "pronoun",
+    "rank": 52,
+    "example_es": "Él es mi hermano.",
+    "example_en": "He is my brother."
+  },
+  {
+    "id": "word-00053",
+    "es": "cuando",
+    "en": "when",
+    "pos": "conjunction",
+    "rank": 53,
+    "example_es": "Te llamo cuando llegue.",
+    "example_en": "I will call you when I arrive."
+  },
+  {
+    "id": "word-00054",
+    "es": "estás",
+    "en": "you are (singular)",
+    "pos": "verb",
+    "rank": 54,
+    "example_es": "¿Estás en casa?",
+    "example_en": "Are you at home?"
+  },
+  {
+    "id": "word-00055",
+    "es": "sé",
+    "en": "I know",
+    "pos": "verb",
+    "rank": 55,
+    "example_es": "No sé la respuesta.",
+    "example_en": "I do not know the answer."
+  },
+  {
+    "id": "word-00056",
+    "es": "tú",
+    "en": "you (singular)",
+    "pos": "pronoun",
+    "rank": 56,
+    "example_es": "¿Tú vienes hoy?",
+    "example_en": "Are you coming today?"
+  },
+  {
+    "id": "word-00057",
+    "es": "nos",
+    "en": "us; ourselves",
+    "pos": "pronoun",
+    "rank": 57,
+    "example_es": "Nos vemos mañana.",
+    "example_en": "See you tomorrow."
+  },
+  {
+    "id": "word-00058",
+    "es": "nada",
+    "en": "nothing",
+    "pos": "pronoun",
+    "rank": 58,
+    "example_es": "No quiero nada.",
+    "example_en": "I do not want anything."
+  },
+  {
+    "id": "word-00059",
+    "es": "cómo",
+    "en": "how",
+    "pos": "adverb",
+    "rank": 59,
+    "example_es": "¿Cómo estás?",
+    "example_en": "How are you?"
+  },
+  {
+    "id": "word-00060",
+    "es": "este",
+    "en": "this",
+    "pos": "determiner",
+    "rank": 60,
+    "example_es": "Este libro es mío.",
+    "example_en": "This book is mine."
+  },
+  {
+    "id": "word-00061",
+    "es": "o",
+    "en": "or",
+    "pos": "conjunction",
+    "rank": 61,
+    "example_es": "¿Café o té?",
+    "example_en": "Coffee or tea?"
+  },
+  {
+    "id": "word-00062",
+    "es": "he",
+    "en": "I have (auxiliary)",
+    "pos": "verb",
+    "rank": 62,
+    "example_es": "He comprado pan.",
+    "example_en": "I have bought bread."
+  },
+  {
+    "id": "word-00063",
+    "es": "ser",
+    "en": "to be",
+    "pos": "verb",
+    "rank": 63,
+    "example_es": "Quiero ser profesor.",
+    "example_en": "I want to be a teacher."
+  },
+  {
+    "id": "word-00064",
+    "es": "tiene",
+    "en": "has",
+    "pos": "verb",
+    "rank": 64,
+    "example_es": "La casa tiene dos baños.",
+    "example_en": "The house has two bathrooms."
+  },
+  {
+    "id": "word-00065",
+    "es": "puedo",
+    "en": "I can",
+    "pos": "verb",
+    "rank": 65,
+    "example_es": "¿Puedo entrar?",
+    "example_en": "Can I come in?"
+  },
+  {
+    "id": "word-00066",
+    "es": "ella",
+    "en": "she",
+    "pos": "pronoun",
+    "rank": 66,
+    "example_es": "Ella estudia aquí.",
+    "example_en": "She studies here."
+  },
+  {
+    "id": "word-00067",
+    "es": "quiero",
+    "en": "I want",
+    "pos": "verb",
+    "rank": 67,
+    "example_es": "Quiero una mesa.",
+    "example_en": "I want a table."
+  },
+  {
+    "id": "word-00068",
+    "es": "hacer",
+    "en": "to do; to make",
+    "pos": "verb",
+    "rank": 68,
+    "example_es": "Voy a hacer la cena.",
+    "example_en": "I am going to make dinner."
+  },
+  {
+    "id": "word-00069",
+    "es": "fue",
+    "en": "was; went",
+    "pos": "verb",
+    "rank": 69,
+    "example_es": "La clase fue fácil.",
+    "example_en": "The class was easy."
+  },
+  {
+    "id": "word-00070",
+    "es": "gracias",
+    "en": "thank you",
+    "pos": "interjection",
+    "rank": 70,
+    "example_es": "Gracias por el café.",
+    "example_en": "Thank you for the coffee."
+  },
+  {
+    "id": "word-00071",
+    "es": "vez",
+    "en": "time (occasion)",
+    "pos": "noun",
+    "rank": 71,
+    "example_es": "Es mi primera vez aquí.",
+    "example_en": "It is my first time here."
+  },
+  {
+    "id": "word-00072",
+    "es": "era",
+    "en": "was",
+    "pos": "verb",
+    "rank": 72,
+    "example_es": "El piso era pequeño.",
+    "example_en": "The flat was small."
+  },
+  {
+    "id": "word-00073",
+    "es": "soy",
+    "en": "I am",
+    "pos": "verb",
+    "rank": 73,
+    "example_es": "Soy estudiante.",
+    "example_en": "I am a student."
+  },
+  {
+    "id": "word-00075",
+    "es": "todos",
+    "en": "everyone; all",
+    "pos": "pronoun",
+    "rank": 75,
+    "example_es": "Todos están aquí.",
+    "example_en": "Everyone is here."
+  },
+  {
+    "id": "word-00076",
+    "es": "porque",
+    "en": "because",
+    "pos": "conjunction",
+    "rank": 76,
+    "example_es": "Voy porque tengo tiempo.",
+    "example_en": "I am going because I have time."
+  },
+  {
+    "id": "word-00077",
+    "es": "son",
+    "en": "are",
+    "pos": "verb",
+    "rank": 77,
+    "example_es": "Son mis amigos.",
+    "example_en": "They are my friends."
+  },
+  {
+    "id": "word-00078",
+    "es": "tienes",
+    "en": "you have (singular)",
+    "pos": "verb",
+    "rank": 78,
+    "example_es": "¿Tienes tiempo?",
+    "example_en": "Do you have time?"
+  },
+  {
+    "id": "word-00079",
+    "es": "creo",
+    "en": "I think",
+    "pos": "verb",
+    "rank": 79,
+    "example_es": "Creo que sí.",
+    "example_en": "I think so."
+  },
+  {
+    "id": "word-00080",
+    "es": "voy",
+    "en": "I go",
+    "pos": "verb",
+    "rank": 80,
+    "example_es": "Voy a Madrid.",
+    "example_en": "I am going to Madrid."
+  },
+  {
+    "id": "word-00081",
+    "es": "sabes",
+    "en": "you know (singular)",
+    "pos": "verb",
+    "rank": 81,
+    "example_es": "¿Sabes su nombre?",
+    "example_en": "Do you know her name?"
+  },
+  {
+    "id": "word-00082",
+    "es": "estaba",
+    "en": "was (state/location)",
+    "pos": "verb",
+    "rank": 82,
+    "example_es": "Estaba en el bar.",
+    "example_en": "I was at the bar."
+  },
+  {
+    "id": "word-00083",
+    "es": "puede",
+    "en": "can",
+    "pos": "verb",
+    "rank": 83,
+    "example_es": "Ana puede venir.",
+    "example_en": "Ana can come."
+  },
+  {
+    "id": "word-00084",
+    "es": "eres",
+    "en": "you are (singular)",
+    "pos": "verb",
+    "rank": 84,
+    "example_es": "¿Eres estudiante?",
+    "example_en": "Are you a student?"
+  },
+  {
+    "id": "word-00085",
+    "es": "ese",
+    "en": "that",
+    "pos": "determiner",
+    "rank": 85,
+    "example_es": "Ese bar es bueno.",
+    "example_en": "That bar is good."
+  },
+  {
+    "id": "word-00086",
+    "es": "usted",
+    "en": "you (formal singular)",
+    "pos": "pronoun",
+    "rank": 86,
+    "example_es": "¿Usted quiere café?",
+    "example_en": "Would you like coffee?"
+  },
+  {
+    "id": "word-00087",
+    "es": "entonces",
+    "en": "then",
+    "pos": "adverb",
+    "rank": 87,
+    "example_es": "Entonces vamos.",
+    "example_en": "Then let's go."
+  },
+  {
+    "id": "word-00088",
+    "es": "hola",
+    "en": "hello",
+    "pos": "interjection",
+    "rank": 88,
+    "example_es": "Hola, soy Ana.",
+    "example_en": "Hello, I am Ana."
+  },
+  {
+    "id": "word-00089",
+    "es": "solo",
+    "en": "alone; only",
+    "pos": "adjective",
+    "rank": 89,
+    "example_es": "Vivo solo.",
+    "example_en": "I live alone."
+  },
+  {
+    "id": "word-00090",
+    "es": "verdad",
+    "en": "truth",
+    "pos": "noun",
+    "rank": 90,
+    "example_es": "Es verdad.",
+    "example_en": "It is true."
+  },
+  {
+    "id": "word-00091",
+    "es": "casa",
+    "en": "house; home",
+    "pos": "noun",
+    "rank": 91,
+    "example_es": "Estoy en casa.",
+    "example_en": "I am at home."
+  },
+  {
+    "id": "word-00092",
+    "es": "tan",
+    "en": "so",
+    "pos": "adverb",
+    "rank": 92,
+    "example_es": "No es tan caro.",
+    "example_en": "It is not so expensive."
+  },
+  {
+    "id": "word-00093",
+    "es": "quién",
+    "en": "who",
+    "pos": "pronoun",
+    "rank": 93,
+    "example_es": "¿Quién viene?",
+    "example_en": "Who is coming?"
+  },
+  {
+    "id": "word-00094",
+    "es": "sus",
+    "en": "his; her (plural things)",
+    "pos": "determiner",
+    "rank": 94,
+    "example_es": "Sus libros están aquí.",
+    "example_en": "Her books are here."
+  },
+  {
+    "id": "word-00095",
+    "es": "tiempo",
+    "en": "time; weather",
+    "pos": "noun",
+    "rank": 95,
+    "example_es": "Tengo poco tiempo.",
+    "example_en": "I have little time."
+  },
+  {
+    "id": "word-00096",
+    "es": "dos",
+    "en": "two",
+    "pos": "numeral",
+    "rank": 96,
+    "example_es": "Quiero dos cafés.",
+    "example_en": "I want two coffees."
+  },
+  {
+    "id": "word-00097",
+    "es": "esa",
+    "en": "that",
+    "pos": "determiner",
+    "rank": 97,
+    "example_es": "Esa silla está libre.",
+    "example_en": "That chair is free."
+  },
+  {
+    "id": "word-00098",
+    "es": "nunca",
+    "en": "never",
+    "pos": "adverb",
+    "rank": 98,
+    "example_es": "Nunca tomo té.",
+    "example_en": "I never drink tea."
+  },
+  {
+    "id": "word-00099",
+    "es": "dónde",
+    "en": "where",
+    "pos": "adverb",
+    "rank": 99,
+    "example_es": "¿Dónde está el baño?",
+    "example_en": "Where is the bathroom?"
+  },
+  {
+    "id": "word-00100",
+    "es": "va",
+    "en": "goes",
+    "pos": "verb",
+    "rank": 100,
+    "example_es": "El tren va al centro.",
+    "example_en": "The train goes to the centre."
+  },
+  {
+    "id": "word-00102",
+    "es": "favor",
+    "en": "favour",
+    "pos": "noun",
+    "rank": 102,
+    "example_es": "Un café, por favor.",
+    "example_en": "A coffee, please."
+  },
+  {
+    "id": "word-00103",
+    "es": "mucho",
+    "en": "a lot",
+    "pos": "adverb",
+    "rank": 103,
+    "example_es": "Trabajo mucho.",
+    "example_en": "I work a lot."
+  },
+  {
+    "id": "word-00104",
+    "es": "mí",
+    "en": "me (after preposition)",
+    "pos": "pronoun",
+    "rank": 104,
+    "example_es": "Esto es para mí.",
+    "example_en": "This is for me."
+  },
+  {
+    "id": "word-00105",
+    "es": "quieres",
+    "en": "you want (singular)",
+    "pos": "verb",
+    "rank": 105,
+    "example_es": "¿Quieres agua?",
+    "example_en": "Do you want water?"
+  },
+  {
+    "id": "word-00106",
+    "es": "siento",
+    "en": "I feel; I am sorry",
+    "pos": "verb",
+    "rank": 106,
+    "example_es": "Lo siento, no entiendo.",
+    "example_en": "Sorry, I do not understand."
+  },
+  {
+    "id": "word-00107",
+    "es": "señor",
+    "en": "Mr; gentleman",
+    "pos": "noun",
+    "rank": 107,
+    "example_es": "Buenos días, señor.",
+    "example_en": "Good morning, sir."
+  },
+  {
+    "id": "word-00108",
+    "es": "mejor",
+    "en": "better",
+    "pos": "adverb",
+    "rank": 108,
+    "example_es": "Hoy estoy mejor.",
+    "example_en": "I feel better today."
+  },
+  {
+    "id": "word-00109",
+    "es": "hace",
+    "en": "does; makes",
+    "pos": "verb",
+    "rank": 109,
+    "example_es": "Hace frío.",
+    "example_en": "It is cold."
+  },
+  {
+    "id": "word-00110",
+    "es": "has",
+    "en": "you have (auxiliary)",
+    "pos": "verb",
+    "rank": 110,
+    "example_es": "¿Has comido?",
+    "example_en": "Have you eaten?"
+  },
+  {
+    "id": "word-00111",
+    "es": "decir",
+    "en": "to say",
+    "pos": "verb",
+    "rank": 111,
+    "example_es": "Quiero decir algo.",
+    "example_en": "I want to say something."
+  },
+  {
+    "id": "word-00112",
+    "es": "también",
+    "en": "also",
+    "pos": "adverb",
+    "rank": 112,
+    "example_es": "Yo también voy.",
+    "example_en": "I am going too."
+  },
+  {
+    "id": "word-00113",
+    "es": "sobre",
+    "en": "on; about",
+    "pos": "preposition",
+    "rank": 113,
+    "example_es": "El libro está sobre la mesa.",
+    "example_en": "The book is on the table."
+  },
+  {
+    "id": "word-00115",
+    "es": "sin",
+    "en": "without",
+    "pos": "preposition",
+    "rank": 115,
+    "example_es": "Un café sin azúcar.",
+    "example_en": "A coffee without sugar."
+  },
+  {
+    "id": "word-00116",
+    "es": "tenemos",
+    "en": "we have",
+    "pos": "verb",
+    "rank": 116,
+    "example_es": "Tenemos una mesa.",
+    "example_en": "We have a table."
+  },
+  {
+    "id": "word-00117",
+    "es": "están",
+    "en": "are (state/location)",
+    "pos": "verb",
+    "rank": 117,
+    "example_es": "Las llaves están aquí.",
+    "example_en": "The keys are here."
+  },
+  {
+    "id": "word-00118",
+    "es": "ti",
+    "en": "you (after preposition)",
+    "pos": "pronoun",
+    "rank": 118,
+    "example_es": "Es para ti.",
+    "example_en": "It is for you."
+  },
+  {
+    "id": "word-00119",
+    "es": "puedes",
+    "en": "you can (singular)",
+    "pos": "verb",
+    "rank": 119,
+    "example_es": "¿Puedes venir?",
+    "example_en": "Can you come?"
+  },
+  {
+    "id": "word-00120",
+    "es": "ver",
+    "en": "to see",
+    "pos": "verb",
+    "rank": 120,
+    "example_es": "Quiero ver el piso.",
+    "example_en": "I want to see the flat."
+  },
+  {
+    "id": "word-00121",
+    "es": "hombre",
+    "en": "man",
+    "pos": "noun",
+    "rank": 121,
+    "example_es": "Ese hombre es mi vecino.",
+    "example_en": "That man is my neighbour."
+  },
+  {
+    "id": "word-00122",
+    "es": "vida",
+    "en": "life",
+    "pos": "noun",
+    "rank": 122,
+    "example_es": "Me gusta la vida aquí.",
+    "example_en": "I like life here."
+  },
+  {
+    "id": "word-00123",
+    "es": "alguien",
+    "en": "someone",
+    "pos": "pronoun",
+    "rank": 123,
+    "example_es": "Hay alguien en casa.",
+    "example_en": "There is someone at home."
+  },
+  {
+    "id": "word-00124",
+    "es": "cosas",
+    "en": "things",
+    "pos": "noun",
+    "rank": 124,
+    "example_es": "Tengo muchas cosas.",
+    "example_en": "I have lots of things."
+  },
+  {
+    "id": "word-00125",
+    "es": "siempre",
+    "en": "always",
+    "pos": "adverb",
+    "rank": 125,
+    "example_es": "Siempre desayuno aquí.",
+    "example_en": "I always have breakfast here."
+  },
+  {
+    "id": "word-00126",
+    "es": "hasta",
+    "en": "until",
+    "pos": "preposition",
+    "rank": 126,
+    "example_es": "Trabajo hasta las dos.",
+    "example_en": "I work until two."
+  },
+  {
+    "id": "word-00127",
+    "es": "ahí",
+    "en": "there",
+    "pos": "adverb",
+    "rank": 127,
+    "example_es": "La silla está ahí.",
+    "example_en": "The chair is there."
+  },
+  {
+    "id": "word-00128",
+    "es": "ir",
+    "en": "to go",
+    "pos": "verb",
+    "rank": 128,
+    "example_es": "Quiero ir al centro.",
+    "example_en": "I want to go to the centre."
+  },
+  {
+    "id": "word-00129",
+    "es": "años",
+    "en": "years",
+    "pos": "noun",
+    "rank": 129,
+    "example_es": "Tengo veinte años.",
+    "example_en": "I am twenty years old."
+  },
+  {
+    "id": "word-00130",
+    "es": "antes",
+    "en": "before",
+    "pos": "adverb",
+    "rank": 130,
+    "example_es": "Llego antes de las ocho.",
+    "example_en": "I arrive before eight."
+  },
+  {
+    "id": "word-00131",
+    "es": "estar",
+    "en": "to be (state/location)",
+    "pos": "verb",
+    "rank": 131,
+    "example_es": "Quiero estar aquí.",
+    "example_en": "I want to be here."
+  },
+  {
+    "id": "word-00132",
+    "es": "ni",
+    "en": "nor",
+    "pos": "conjunction",
+    "rank": 132,
+    "example_es": "No tengo café ni té.",
+    "example_en": "I have neither coffee nor tea."
+  },
+  {
+    "id": "word-00133",
+    "es": "poco",
+    "en": "little",
+    "pos": "determiner",
+    "rank": 133,
+    "example_es": "Hablo poco español.",
+    "example_en": "I speak little Spanish."
+  },
+  {
+    "id": "word-00134",
+    "es": "día",
+    "en": "day",
+    "pos": "noun",
+    "rank": 134,
+    "example_es": "Hoy es un buen día.",
+    "example_en": "Today is a good day."
+  },
+  {
+    "id": "word-00135",
+    "es": "uno",
+    "en": "one",
+    "pos": "numeral",
+    "rank": 135,
+    "example_es": "Solo quiero uno.",
+    "example_en": "I only want one."
+  },
+  {
+    "id": "word-00136",
+    "es": "noche",
+    "en": "night",
+    "pos": "noun",
+    "rank": 136,
+    "example_es": "Trabajo de noche.",
+    "example_en": "I work at night."
+  },
+  {
+    "id": "word-00137",
+    "es": "hecho",
+    "en": "done; made",
+    "pos": "verb",
+    "rank": 137,
+    "example_es": "He hecho la cena.",
+    "example_en": "I have made dinner."
+  },
+  {
+    "id": "word-00138",
+    "es": "mis",
+    "en": "my (plural)",
+    "pos": "determiner",
+    "rank": 138,
+    "example_es": "Mis amigos vienen.",
+    "example_en": "My friends are coming."
+  },
+  {
+    "id": "word-00139",
+    "es": "estamos",
+    "en": "we are",
+    "pos": "verb",
+    "rank": 139,
+    "example_es": "Estamos en el centro.",
+    "example_en": "We are in the centre."
+  },
+  {
+    "id": "word-00140",
+    "es": "otra",
+    "en": "another",
+    "pos": "determiner",
+    "rank": 140,
+    "example_es": "Quiero otra taza.",
+    "example_en": "I want another cup."
+  },
+  {
+    "id": "word-00141",
+    "es": "acuerdo",
+    "en": "agreement",
+    "pos": "noun",
+    "rank": 141,
+    "example_es": "Estoy de acuerdo.",
+    "example_en": "I agree."
+  },
+  {
+    "id": "word-00142",
+    "es": "trabajo",
+    "en": "work; job",
+    "pos": "noun",
+    "rank": 142,
+    "example_es": "Tengo trabajo mañana.",
+    "example_en": "I have work tomorrow."
+  },
+  {
+    "id": "word-00143",
+    "es": "nosotros",
+    "en": "we",
+    "pos": "pronoun",
+    "rank": 143,
+    "example_es": "Nosotros vivimos aquí.",
+    "example_en": "We live here."
+  },
+  {
+    "id": "word-00144",
+    "es": "parece",
+    "en": "seems",
+    "pos": "verb",
+    "rank": 144,
+    "example_es": "Parece fácil.",
+    "example_en": "It seems easy."
+  },
+  {
+    "id": "word-00145",
+    "es": "gente",
+    "en": "people",
+    "pos": "noun",
+    "rank": 145,
+    "example_es": "Hay mucha gente.",
+    "example_en": "There are lots of people."
+  },
+  {
+    "id": "word-00146",
+    "es": "sea",
+    "en": "be (subjunctive)",
+    "pos": "verb",
+    "rank": 146,
+    "example_es": "Quizá sea fácil.",
+    "example_en": "Perhaps it is easy."
+  },
+  {
+    "id": "word-00147",
+    "es": "padre",
+    "en": "father",
+    "pos": "noun",
+    "rank": 147,
+    "example_es": "Mi padre viene hoy.",
+    "example_en": "My father is coming today."
+  },
+  {
+    "id": "word-00148",
+    "es": "mira",
+    "en": "look (singular command)",
+    "pos": "verb",
+    "rank": 148,
+    "example_es": "Mira el menú.",
+    "example_en": "Look at the menu."
+  },
+  {
+    "id": "word-00149",
+    "es": "mismo",
+    "en": "same",
+    "pos": "adjective",
+    "rank": 149,
+    "example_es": "Es el mismo bar.",
+    "example_en": "It is the same bar."
+  },
+  {
+    "id": "word-00150",
+    "es": "dijo",
+    "en": "said",
+    "pos": "verb",
+    "rank": 150,
+    "example_es": "Ana dijo que sí.",
+    "example_en": "Ana said yes."
+  },
+  {
+    "id": "word-00151",
+    "es": "nadie",
+    "en": "nobody",
+    "pos": "pronoun",
+    "rank": 151,
+    "example_es": "No hay nadie.",
+    "example_en": "There is nobody here."
+  },
+  {
+    "id": "word-00152",
+    "es": "quiere",
+    "en": "wants",
+    "pos": "verb",
+    "rank": 152,
+    "example_es": "Ana quiere agua.",
+    "example_en": "Ana wants water."
+  },
+  {
+    "id": "word-00153",
+    "es": "podría",
+    "en": "could",
+    "pos": "verb",
+    "rank": 153,
+    "example_es": "¿Podría pagar aquí?",
+    "example_en": "Could I pay here?"
+  },
+  {
+    "id": "word-00154",
+    "es": "hablar",
+    "en": "to speak",
+    "pos": "verb",
+    "rank": 154,
+    "example_es": "Quiero hablar español.",
+    "example_en": "I want to speak Spanish."
+  },
+  {
+    "id": "word-00155",
+    "es": "vas",
+    "en": "you go (singular)",
+    "pos": "verb",
+    "rank": 155,
+    "example_es": "¿Vas al centro?",
+    "example_en": "Are you going to the centre?"
+  },
+  {
+    "id": "word-00156",
+    "es": "ellos",
+    "en": "they",
+    "pos": "pronoun",
+    "rank": 156,
+    "example_es": "Ellos viven cerca.",
+    "example_en": "They live nearby."
+  },
+  {
+    "id": "word-00158",
+    "es": "tal",
+    "en": "such (in greetings)",
+    "pos": "adjective",
+    "rank": 158,
+    "example_es": "¿Qué tal?",
+    "example_en": "How is it going?"
+  },
+  {
+    "id": "word-00159",
+    "es": "pasa",
+    "en": "happens; passes",
+    "pos": "verb",
+    "rank": 159,
+    "example_es": "¿Qué pasa?",
+    "example_en": "What is happening?"
+  },
+  {
+    "id": "word-00160",
+    "es": "fuera",
+    "en": "outside",
+    "pos": "adverb",
+    "rank": 160,
+    "example_es": "La mesa está fuera.",
+    "example_en": "The table is outside."
+  },
+  {
+    "id": "word-00161",
+    "es": "después",
+    "en": "afterwards",
+    "pos": "adverb",
+    "rank": 161,
+    "example_es": "Nos vemos después.",
+    "example_en": "See you afterwards."
+  },
+  {
+    "id": "word-00162",
+    "es": "han",
+    "en": "they have (auxiliary)",
+    "pos": "verb",
+    "rank": 162,
+    "example_es": "Han llegado mis amigos.",
+    "example_en": "My friends have arrived."
+  },
+  {
+    "id": "word-00163",
+    "es": "desde",
+    "en": "from; since",
+    "pos": "preposition",
+    "rank": 163,
+    "example_es": "Voy andando desde casa.",
+    "example_en": "I walk from home."
+  },
+  {
+    "id": "word-00164",
+    "es": "dinero",
+    "en": "money",
+    "pos": "noun",
+    "rank": 164,
+    "example_es": "No tengo dinero.",
+    "example_en": "I have no money."
+  },
+  {
+    "id": "word-00165",
+    "es": "mundo",
+    "en": "world",
+    "pos": "noun",
+    "rank": 165,
+    "example_es": "Quiero conocer el mundo.",
+    "example_en": "I want to see the world."
+  },
+  {
+    "id": "word-00166",
+    "es": "claro",
+    "en": "clear; of course",
+    "pos": "adjective",
+    "rank": 166,
+    "example_es": "Claro, puedes venir.",
+    "example_en": "Of course, you can come."
+  },
+  {
+    "id": "word-00167",
+    "es": "momento",
+    "en": "moment",
+    "pos": "noun",
+    "rank": 167,
+    "example_es": "Un momento, por favor.",
+    "example_en": "One moment, please."
+  },
+  {
+    "id": "word-00168",
+    "es": "les",
+    "en": "to them",
+    "pos": "pronoun",
+    "rank": 168,
+    "example_es": "Les doy agua.",
+    "example_en": "I give them water."
+  },
+  {
+    "id": "word-00169",
+    "es": "tener",
+    "en": "to have",
+    "pos": "verb",
+    "rank": 169,
+    "example_es": "Quiero tener tiempo.",
+    "example_en": "I want to have time."
+  },
+  {
+    "id": "word-00170",
+    "es": "estado",
+    "en": "been",
+    "pos": "verb",
+    "rank": 170,
+    "example_es": "He estado en Madrid.",
+    "example_en": "I have been to Madrid."
+  },
+  {
+    "id": "word-00171",
+    "es": "otro",
+    "en": "another",
+    "pos": "determiner",
+    "rank": 171,
+    "example_es": "Quiero otro café.",
+    "example_en": "I want another coffee."
+  },
+  {
+    "id": "word-00172",
+    "es": "había",
+    "en": "there was; had",
+    "pos": "verb",
+    "rank": 172,
+    "example_es": "Había una mesa libre.",
+    "example_en": "There was a free table."
+  },
+  {
+    "id": "word-00173",
+    "es": "mañana",
+    "en": "tomorrow; morning",
+    "pos": "adverb",
+    "rank": 173,
+    "example_es": "Voy mañana.",
+    "example_en": "I am going tomorrow."
+  },
+  {
+    "id": "word-00174",
+    "es": "tenía",
+    "en": "had",
+    "pos": "verb",
+    "rank": 174,
+    "example_es": "Tenía dos euros.",
+    "example_en": "I had two euros."
+  },
+  {
+    "id": "word-00175",
+    "es": "madre",
+    "en": "mother",
+    "pos": "noun",
+    "rank": 175,
+    "example_es": "Mi madre vive cerca.",
+    "example_en": "My mother lives nearby."
+  },
+  {
+    "id": "word-00176",
+    "es": "vale",
+    "en": "okay",
+    "pos": "interjection",
+    "rank": 176,
+    "example_es": "Vale, nos vemos.",
+    "example_en": "Okay, see you."
+  },
+  {
+    "id": "word-00177",
+    "es": "lugar",
+    "en": "place",
+    "pos": "noun",
+    "rank": 177,
+    "example_es": "Es un lugar tranquilo.",
+    "example_en": "It is a quiet place."
+  },
+  {
+    "id": "word-00178",
+    "es": "haciendo",
+    "en": "doing; making",
+    "pos": "verb",
+    "rank": 178,
+    "example_es": "Estoy haciendo la cena.",
+    "example_en": "I am making dinner."
+  },
+  {
+    "id": "word-00179",
+    "es": "donde",
+    "en": "where (relative)",
+    "pos": "adverb",
+    "rank": 179,
+    "example_es": "Es el bar donde trabajo.",
+    "example_en": "It is the bar where I work."
+  },
+  {
+    "id": "word-00180",
+    "es": "seguro",
+    "en": "safe; sure",
+    "pos": "adjective",
+    "rank": 180,
+    "example_es": "Estoy seguro.",
+    "example_en": "I am sure."
+  },
+  {
+    "id": "word-00181",
+    "es": "sabe",
+    "en": "knows",
+    "pos": "verb",
+    "rank": 181,
+    "example_es": "Ana sabe mi nombre.",
+    "example_en": "Ana knows my name."
+  },
+  {
+    "id": "word-00182",
+    "es": "podemos",
+    "en": "we can",
+    "pos": "verb",
+    "rank": 182,
+    "example_es": "Podemos ir andando.",
+    "example_en": "We can walk there."
+  },
+  {
+    "id": "word-00183",
+    "es": "tus",
+    "en": "your (singular, plural things)",
+    "pos": "determiner",
+    "rank": 183,
+    "example_es": "Tus llaves están aquí.",
+    "example_en": "Your keys are here."
+  },
+  {
+    "id": "word-00184",
+    "es": "espera",
+    "en": "wait (singular command)",
+    "pos": "verb",
+    "rank": 184,
+    "example_es": "Espera un momento.",
+    "example_en": "Wait a moment."
+  },
+  {
+    "id": "word-00185",
+    "es": "nuevo",
+    "en": "new",
+    "pos": "adjective",
+    "rank": 185,
+    "example_es": "Tengo un móvil nuevo.",
+    "example_en": "I have a new phone."
+  },
+  {
+    "id": "word-00186",
+    "es": "sido",
+    "en": "been",
+    "pos": "verb",
+    "rank": 186,
+    "example_es": "Ha sido fácil.",
+    "example_en": "It has been easy."
+  },
+  {
+    "id": "word-00187",
+    "es": "cosa",
+    "en": "thing",
+    "pos": "noun",
+    "rank": 187,
+    "example_es": "Quiero una cosa.",
+    "example_en": "I want one thing."
+  },
+  {
+    "id": "word-00188",
+    "es": "hijo",
+    "en": "son",
+    "pos": "noun",
+    "rank": 188,
+    "example_es": "Su hijo estudia aquí.",
+    "example_en": "Her son studies here."
+  },
+  {
+    "id": "word-00189",
+    "es": "allí",
+    "en": "over there",
+    "pos": "adverb",
+    "rank": 189,
+    "example_es": "El banco está allí.",
+    "example_en": "The bank is over there."
+  },
+  {
+    "id": "word-00190",
+    "es": "menos",
+    "en": "less; fewer",
+    "pos": "determiner",
+    "rank": 190,
+    "example_es": "Hoy tengo menos tiempo.",
+    "example_en": "I have less time today."
+  },
+  {
+    "id": "word-00191",
+    "es": "tipo",
+    "en": "type; kind",
+    "pos": "noun",
+    "rank": 191,
+    "example_es": "¿Qué tipo de pan quieres?",
+    "example_en": "What kind of bread do you want?"
+  },
+  {
+    "id": "word-00192",
+    "es": "amigo",
+    "en": "friend (male)",
+    "pos": "noun",
+    "rank": 192,
+    "example_es": "Luis es mi amigo.",
+    "example_en": "Luis is my friend."
+  },
+  {
+    "id": "word-00193",
+    "es": "gran",
+    "en": "great; big",
+    "pos": "adjective",
+    "rank": 193,
+    "example_es": "Es un gran amigo.",
+    "example_en": "He is a great friend."
+  },
+  {
+    "id": "word-00194",
+    "es": "nuestro",
+    "en": "our",
+    "pos": "determiner",
+    "rank": 194,
+    "example_es": "Este es nuestro piso.",
+    "example_en": "This is our flat."
+  },
+  {
+    "id": "word-00195",
+    "es": "mujer",
+    "en": "woman; wife",
+    "pos": "noun",
+    "rank": 195,
+    "example_es": "Esa mujer es mi profesora.",
+    "example_en": "That woman is my teacher."
+  },
+  {
+    "id": "word-00196",
+    "es": "mamá",
+    "en": "mum",
+    "pos": "noun",
+    "rank": 196,
+    "example_es": "Mamá viene mañana.",
+    "example_en": "Mum is coming tomorrow."
+  },
+  {
+    "id": "word-00197",
+    "es": "luego",
+    "en": "later",
+    "pos": "adverb",
+    "rank": 197,
+    "example_es": "Hasta luego.",
+    "example_en": "See you later."
+  },
+  {
+    "id": "word-00198",
+    "es": "papá",
+    "en": "dad",
+    "pos": "noun",
+    "rank": 198,
+    "example_es": "Papá está en casa.",
+    "example_en": "Dad is at home."
+  },
+  {
+    "id": "word-00199",
+    "es": "días",
+    "en": "days",
+    "pos": "noun",
+    "rank": 199,
+    "example_es": "Estoy aquí tres días.",
+    "example_en": "I am here for three days."
+  },
+  {
+    "id": "word-00200",
+    "es": "dice",
+    "en": "says",
+    "pos": "verb",
+    "rank": 200,
+    "example_es": "¿Qué dice el menú?",
+    "example_en": "What does the menu say?"
+  },
+  {
+    "id": "word-00201",
+    "es": "hoy",
+    "en": "today",
+    "pos": "adverb",
+    "rank": 201,
+    "example_es": "Hoy tengo clase.",
+    "example_en": "I have class today."
+  },
+  {
+    "id": "word-00202",
+    "es": "tres",
+    "en": "three",
+    "pos": "numeral",
+    "rank": 202,
+    "example_es": "Somos tres.",
+    "example_en": "There are three of us."
+  },
+  {
+    "id": "word-00203",
+    "es": "buena",
+    "en": "good",
+    "pos": "adjective",
+    "rank": 203,
+    "example_es": "Es una buena idea.",
+    "example_en": "It is a good idea."
+  },
+  {
+    "id": "word-00204",
+    "es": "necesito",
+    "en": "I need",
+    "pos": "verb",
+    "rank": 204,
+    "example_es": "Necesito ayuda.",
+    "example_en": "I need help."
+  },
+  {
+    "id": "word-00205",
+    "es": "dije",
+    "en": "I said",
+    "pos": "verb",
+    "rank": 205,
+    "example_es": "Dije que sí.",
+    "example_en": "I said yes."
+  },
+  {
+    "id": "word-00206",
+    "es": "oye",
+    "en": "listen; hey (singular)",
+    "pos": "verb",
+    "rank": 206,
+    "example_es": "Oye, ¿vienes?",
+    "example_en": "Hey, are you coming?"
+  },
+  {
+    "id": "word-00207",
+    "es": "gusta",
+    "en": "is pleasing (like)",
+    "pos": "verb",
+    "rank": 207,
+    "example_es": "Me gusta este bar.",
+    "example_en": "I like this bar."
+  },
+  {
+    "id": "word-00208",
+    "es": "quería",
+    "en": "wanted; would like",
+    "pos": "verb",
+    "rank": 208,
+    "example_es": "Quería un café.",
+    "example_en": "I would like a coffee."
+  },
+  {
+    "id": "word-00209",
+    "es": "será",
+    "en": "will be",
+    "pos": "verb",
+    "rank": 209,
+    "example_es": "Será fácil.",
+    "example_en": "It will be easy."
+  },
+  {
+    "id": "word-00210",
+    "es": "haber",
+    "en": "to have (auxiliary)",
+    "pos": "verb",
+    "rank": 210,
+    "example_es": "Gracias por haber venido.",
+    "example_en": "Thank you for coming."
+  },
+  {
+    "id": "word-00211",
+    "es": "parte",
+    "en": "part",
+    "pos": "noun",
+    "rank": 211,
+    "example_es": "Esta parte es fácil.",
+    "example_en": "This part is easy."
+  },
+  {
+    "id": "word-00212",
+    "es": "todas",
+    "en": "all (feminine)",
+    "pos": "determiner",
+    "rank": 212,
+    "example_es": "Todas las mesas están libres.",
+    "example_en": "All the tables are free."
+  },
+  {
+    "id": "word-00213",
+    "es": "crees",
+    "en": "you think (singular)",
+    "pos": "verb",
+    "rank": 213,
+    "example_es": "¿Crees que viene?",
+    "example_en": "Do you think she is coming?"
+  },
+  {
+    "id": "word-00214",
+    "es": "buen",
+    "en": "good",
+    "pos": "adjective",
+    "rank": 214,
+    "example_es": "Es un buen día.",
+    "example_en": "It is a good day."
+  },
+  {
+    "id": "word-00215",
+    "es": "conmigo",
+    "en": "with me",
+    "pos": "pronoun",
+    "rank": 215,
+    "example_es": "¿Vienes conmigo?",
+    "example_en": "Are you coming with me?"
+  },
+  {
+    "id": "word-00216",
+    "es": "nombre",
+    "en": "name",
+    "pos": "noun",
+    "rank": 216,
+    "example_es": "Mi nombre es Ana.",
+    "example_en": "My name is Ana."
+  },
+  {
+    "id": "word-00218",
+    "es": "nuestra",
+    "en": "our",
+    "pos": "determiner",
+    "rank": 218,
+    "example_es": "Esta es nuestra casa.",
+    "example_en": "This is our house."
+  },
+  {
+    "id": "word-00219",
+    "es": "mal",
+    "en": "badly; unwell",
+    "pos": "adverb",
+    "rank": 219,
+    "example_es": "Hoy estoy mal.",
+    "example_en": "I feel unwell today."
+  },
+  {
+    "id": "word-00220",
+    "es": "debe",
+    "en": "must; should",
+    "pos": "verb",
+    "rank": 220,
+    "example_es": "Debe estar en casa.",
+    "example_en": "He must be at home."
+  },
+  {
+    "id": "word-00221",
+    "es": "realmente",
+    "en": "really",
+    "pos": "adverb",
+    "rank": 221,
+    "example_es": "Es realmente fácil.",
+    "example_en": "It is really easy."
+  },
+  {
+    "id": "word-00222",
+    "es": "estas",
+    "en": "these",
+    "pos": "determiner",
+    "rank": 222,
+    "example_es": "Estas sillas están libres.",
+    "example_en": "These chairs are free."
+  },
+  {
+    "id": "word-00223",
+    "es": "aún",
+    "en": "still; yet",
+    "pos": "adverb",
+    "rank": 223,
+    "example_es": "Aún estoy en casa.",
+    "example_en": "I am still at home."
+  },
+  {
+    "id": "word-00224",
+    "es": "mío",
+    "en": "mine",
+    "pos": "pronoun",
+    "rank": 224,
+    "example_es": "Ese libro es mío.",
+    "example_en": "That book is mine."
+  },
+  {
+    "id": "word-00225",
+    "es": "toda",
+    "en": "all (feminine singular)",
+    "pos": "determiner",
+    "rank": 225,
+    "example_es": "Tengo toda la tarde.",
+    "example_en": "I have the whole afternoon."
+  },
+  {
+    "id": "word-00226",
+    "es": "hacerlo",
+    "en": "to do it",
+    "pos": "verb",
+    "rank": 226,
+    "example_es": "Puedo hacerlo mañana.",
+    "example_en": "I can do it tomorrow."
+  },
+  {
+    "id": "word-00227",
+    "es": "cada",
+    "en": "each; every",
+    "pos": "determiner",
+    "rank": 227,
+    "example_es": "Estudio cada día.",
+    "example_en": "I study every day."
+  },
+  {
+    "id": "word-00228",
+    "es": "visto",
+    "en": "seen",
+    "pos": "verb",
+    "rank": 228,
+    "example_es": "He visto el piso.",
+    "example_en": "I have seen the flat."
+  },
+  {
+    "id": "word-00229",
+    "es": "importa",
+    "en": "matters",
+    "pos": "verb",
+    "rank": 229,
+    "example_es": "No importa.",
+    "example_en": "It does not matter."
+  },
+  {
+    "id": "word-00230",
+    "es": "contigo",
+    "en": "with you (singular)",
+    "pos": "pronoun",
+    "rank": 230,
+    "example_es": "Voy contigo.",
+    "example_en": "I am going with you."
+  },
+  {
+    "id": "word-00231",
+    "es": "tienen",
+    "en": "they have",
+    "pos": "verb",
+    "rank": 231,
+    "example_es": "Tienen una mesa libre.",
+    "example_en": "They have a free table."
+  },
+  {
+    "id": "word-00232",
+    "es": "hemos",
+    "en": "we have (auxiliary)",
+    "pos": "verb",
+    "rank": 232,
+    "example_es": "Hemos llegado.",
+    "example_en": "We have arrived."
+  },
+  {
+    "id": "word-00233",
+    "es": "razón",
+    "en": "reason; being right",
+    "pos": "noun",
+    "rank": 233,
+    "example_es": "Tienes razón.",
+    "example_en": "You are right."
+  },
+  {
+    "id": "word-00234",
+    "es": "alguna",
+    "en": "some; any",
+    "pos": "determiner",
+    "rank": 234,
+    "example_es": "¿Tienes alguna pregunta?",
+    "example_en": "Do you have any questions?"
+  },
+  {
+    "id": "word-00235",
+    "es": "tanto",
+    "en": "so much",
+    "pos": "determiner",
+    "rank": 235,
+    "example_es": "No quiero tanto pan.",
+    "example_en": "I do not want so much bread."
+  },
+  {
+    "id": "word-00236",
+    "es": "saber",
+    "en": "to know",
+    "pos": "verb",
+    "rank": 236,
+    "example_es": "Quiero saber el precio.",
+    "example_en": "I want to know the price."
+  },
+  {
+    "id": "word-00237",
+    "es": "hizo",
+    "en": "did; made",
+    "pos": "verb",
+    "rank": 237,
+    "example_es": "Ana hizo la cena.",
+    "example_en": "Ana made dinner."
+  },
+  {
+    "id": "word-00238",
+    "es": "veces",
+    "en": "times",
+    "pos": "noun",
+    "rank": 238,
+    "example_es": "Voy dos veces al mes.",
+    "example_en": "I go twice a month."
+  },
+  {
+    "id": "word-00239",
+    "es": "serio",
+    "en": "serious",
+    "pos": "adjective",
+    "rank": 239,
+    "example_es": "¿En serio?",
+    "example_en": "Really?"
+  },
+  {
+    "id": "word-00240",
+    "es": "ven",
+    "en": "come (singular command)",
+    "pos": "verb",
+    "rank": 240,
+    "example_es": "Ven aquí.",
+    "example_en": "Come here."
+  },
+  {
+    "id": "word-00241",
+    "es": "idea",
+    "en": "idea",
+    "pos": "noun",
+    "rank": 241,
+    "example_es": "Tengo una idea.",
+    "example_en": "I have an idea."
+  },
+  {
+    "id": "word-00243",
+    "es": "tarde",
+    "en": "afternoon; late",
+    "pos": "noun",
+    "rank": 243,
+    "example_es": "Llego por la tarde.",
+    "example_en": "I arrive in the afternoon."
+  },
+  {
+    "id": "word-00244",
+    "es": "problema",
+    "en": "problem",
+    "pos": "noun",
+    "rank": 244,
+    "example_es": "Tengo un problema.",
+    "example_en": "I have a problem."
+  },
+  {
+    "id": "word-00245",
+    "es": "hora",
+    "en": "hour; time",
+    "pos": "noun",
+    "rank": 245,
+    "example_es": "¿Qué hora es?",
+    "example_en": "What time is it?"
+  },
+  {
+    "id": "word-00246",
+    "es": "cierto",
+    "en": "true; certain",
+    "pos": "adjective",
+    "rank": 246,
+    "example_es": "Es cierto.",
+    "example_en": "It is true."
+  },
+  {
+    "id": "word-00247",
+    "es": "dicho",
+    "en": "said",
+    "pos": "verb",
+    "rank": 247,
+    "example_es": "He dicho que sí.",
+    "example_en": "I have said yes."
+  },
+  {
+    "id": "word-00248",
+    "es": "quien",
+    "en": "who (relative)",
+    "pos": "pronoun",
+    "rank": 248,
+    "example_es": "Ana es quien vive aquí.",
+    "example_en": "Ana is the one who lives here."
+  },
+  {
+    "id": "word-00249",
+    "es": "demasiado",
+    "en": "too much; too",
+    "pos": "adverb",
+    "rank": 249,
+    "example_es": "Es demasiado caro.",
+    "example_en": "It is too expensive."
+  },
+  {
+    "id": "word-00250",
+    "es": "amor",
+    "en": "love",
+    "pos": "noun",
+    "rank": 250,
+    "example_es": "Lo hago con amor.",
+    "example_en": "I do it with love."
+  },
+  {
+    "id": "word-00251",
+    "es": "entre",
+    "en": "between; among",
+    "pos": "preposition",
+    "rank": 251,
+    "example_es": "Está entre el bar y el banco.",
+    "example_en": "It is between the bar and the bank."
+  },
+  {
+    "id": "word-00252",
+    "es": "ve",
+    "en": "go (singular command)",
+    "pos": "verb",
+    "rank": 252,
+    "example_es": "Ve a casa.",
+    "example_en": "Go home."
+  },
+  {
+    "id": "word-00253",
+    "es": "pasado",
+    "en": "past; last",
+    "pos": "adjective",
+    "rank": 253,
+    "example_es": "Vine el lunes pasado.",
+    "example_en": "I came last Monday."
+  },
+  {
+    "id": "word-00254",
+    "es": "familia",
+    "en": "family",
+    "pos": "noun",
+    "rank": 254,
+    "example_es": "Mi familia vive lejos.",
+    "example_en": "My family lives far away."
+  },
+  {
+    "id": "word-00255",
+    "es": "estos",
+    "en": "these",
+    "pos": "determiner",
+    "rank": 255,
+    "example_es": "Estos libros son míos.",
+    "example_en": "These books are mine."
+  },
+  {
+    "id": "word-00256",
+    "es": "policía",
+    "en": "police; police officer",
+    "pos": "noun",
+    "rank": 256,
+    "example_es": "La policía está aquí.",
+    "example_en": "The police are here."
+  },
+  {
+    "id": "word-00257",
+    "es": "debería",
+    "en": "should",
+    "pos": "verb",
+    "rank": 257,
+    "example_es": "Debería estudiar hoy.",
+    "example_en": "I should study today."
+  },
+  {
+    "id": "word-00259",
+    "es": "chica",
+    "en": "girl; young woman",
+    "pos": "noun",
+    "rank": 259,
+    "example_es": "Esa chica es mi amiga.",
+    "example_en": "That young woman is my friend."
+  },
+  {
+    "id": "word-00260",
+    "es": "esos",
+    "en": "those",
+    "pos": "determiner",
+    "rank": 260,
+    "example_es": "Esos libros son nuevos.",
+    "example_en": "Those books are new."
+  },
+  {
+    "id": "word-00261",
+    "es": "chicos",
+    "en": "boys; young people",
+    "pos": "noun",
+    "rank": 261,
+    "example_es": "Los chicos están en clase.",
+    "example_en": "The boys are in class."
+  },
+  {
+    "id": "word-00262",
+    "es": "cuenta",
+    "en": "bill; account",
+    "pos": "noun",
+    "rank": 262,
+    "example_es": "La cuenta, por favor.",
+    "example_en": "The bill, please."
+  },
+  {
+    "id": "word-00263",
+    "es": "haces",
+    "en": "you do (singular)",
+    "pos": "verb",
+    "rank": 263,
+    "example_es": "¿Qué haces hoy?",
+    "example_en": "What are you doing today?"
+  },
+  {
+    "id": "word-00264",
+    "es": "todavía",
+    "en": "still; yet",
+    "pos": "adverb",
+    "rank": 264,
+    "example_es": "Todavía tengo tiempo.",
+    "example_en": "I still have time."
+  },
+  {
+    "id": "word-00265",
+    "es": "salir",
+    "en": "to go out",
+    "pos": "verb",
+    "rank": 265,
+    "example_es": "Quiero salir hoy.",
+    "example_en": "I want to go out today."
+  },
+  {
+    "id": "word-00266",
+    "es": "algún",
+    "en": "some; any",
+    "pos": "determiner",
+    "rank": 266,
+    "example_es": "¿Hay algún bar cerca?",
+    "example_en": "Is there a bar nearby?"
+  },
+  {
+    "id": "word-00267",
+    "es": "vaya",
+    "en": "go (subjunctive)",
+    "pos": "verb",
+    "rank": 267,
+    "example_es": "Quizá vaya mañana.",
+    "example_en": "Perhaps I will go tomorrow."
+  },
+  {
+    "id": "word-00268",
+    "es": "unos",
+    "en": "some",
+    "pos": "determiner",
+    "rank": 268,
+    "example_es": "Tengo unos libros.",
+    "example_en": "I have some books."
+  },
+  {
+    "id": "word-00269",
+    "es": "veo",
+    "en": "I see",
+    "pos": "verb",
+    "rank": 269,
+    "example_es": "Veo la parada.",
+    "example_en": "I can see the stop."
+  },
+  {
+    "id": "word-00270",
+    "es": "amigos",
+    "en": "friends",
+    "pos": "noun",
+    "rank": 270,
+    "example_es": "Mis amigos vienen hoy.",
+    "example_en": "My friends are coming today."
+  },
+  {
+    "id": "word-00271",
+    "es": "hermano",
+    "en": "brother",
+    "pos": "noun",
+    "rank": 271,
+    "example_es": "Mi hermano estudia aquí.",
+    "example_en": "My brother studies here."
+  },
+  {
+    "id": "word-00272",
+    "es": "pensé",
+    "en": "I thought",
+    "pos": "verb",
+    "rank": 272,
+    "example_es": "Pensé que venías.",
+    "example_en": "I thought you were coming."
+  },
+  {
+    "id": "word-00273",
+    "es": "sabía",
+    "en": "knew",
+    "pos": "verb",
+    "rank": 273,
+    "example_es": "No sabía tu nombre.",
+    "example_en": "I did not know your name."
+  },
+  {
+    "id": "word-00274",
+    "es": "cabeza",
+    "en": "head",
+    "pos": "noun",
+    "rank": 274,
+    "example_es": "Me duele la cabeza.",
+    "example_en": "My head hurts."
+  },
+  {
+    "id": "word-00276",
+    "es": "cariño",
+    "en": "affection; darling",
+    "pos": "noun",
+    "rank": 276,
+    "example_es": "Gracias, cariño.",
+    "example_en": "Thank you, darling."
+  },
+  {
+    "id": "word-00277",
+    "es": "digo",
+    "en": "I say",
+    "pos": "verb",
+    "rank": 277,
+    "example_es": "Digo que sí.",
+    "example_en": "I say yes."
+  },
+  {
+    "id": "word-00278",
+    "es": "van",
+    "en": "they go",
+    "pos": "verb",
+    "rank": 278,
+    "example_es": "Van al centro.",
+    "example_en": "They are going to the centre."
+  },
+  {
+    "id": "word-00279",
+    "es": "hombres",
+    "en": "men",
+    "pos": "noun",
+    "rank": 279,
+    "example_es": "Los hombres esperan fuera.",
+    "example_en": "The men are waiting outside."
+  },
+  {
+    "id": "word-00280",
+    "es": "buenas",
+    "en": "good (feminine plural); hello",
+    "pos": "adjective",
+    "rank": 280,
+    "example_es": "Buenas tardes.",
+    "example_en": "Good afternoon."
+  },
+  {
+    "id": "word-00281",
+    "es": "somos",
+    "en": "we are",
+    "pos": "verb",
+    "rank": 281,
+    "example_es": "Somos estudiantes.",
+    "example_en": "We are students."
+  },
+  {
+    "id": "word-00282",
+    "es": "cualquier",
+    "en": "any",
+    "pos": "determiner",
+    "rank": 282,
+    "example_es": "Cualquier día está bien.",
+    "example_en": "Any day is fine."
+  },
+  {
+    "id": "word-00283",
+    "es": "forma",
+    "en": "way; shape",
+    "pos": "noun",
+    "rank": 283,
+    "example_es": "Es otra forma de aprender.",
+    "example_en": "It is another way to learn."
+  },
+  {
+    "id": "word-00284",
+    "es": "mientras",
+    "en": "while",
+    "pos": "conjunction",
+    "rank": 284,
+    "example_es": "Leo mientras espero.",
+    "example_en": "I read while I wait."
+  },
+  {
+    "id": "word-00285",
+    "es": "lado",
+    "en": "side",
+    "pos": "noun",
+    "rank": 285,
+    "example_es": "El bar está al lado.",
+    "example_en": "The bar is next door."
+  },
+  {
+    "id": "word-00286",
+    "es": "debo",
+    "en": "I must; I owe",
+    "pos": "verb",
+    "rank": 286,
+    "example_es": "Debo estudiar hoy.",
+    "example_en": "I must study today."
+  },
+  {
+    "id": "word-00287",
+    "es": "sería",
+    "en": "would be",
+    "pos": "verb",
+    "rank": 287,
+    "example_es": "Sería una buena idea.",
+    "example_en": "It would be a good idea."
+  },
+  {
+    "id": "word-00288",
+    "es": "caso",
+    "en": "case",
+    "pos": "noun",
+    "rank": 288,
+    "example_es": "En ese caso, voy.",
+    "example_en": "In that case, I am going."
+  },
+  {
+    "id": "word-00289",
+    "es": "pueden",
+    "en": "they can",
+    "pos": "verb",
+    "rank": 289,
+    "example_es": "Mis amigos pueden venir.",
+    "example_en": "My friends can come."
+  },
+  {
+    "id": "word-00290",
+    "es": "pasó",
+    "en": "happened",
+    "pos": "verb",
+    "rank": 290,
+    "example_es": "¿Qué pasó ayer?",
+    "example_en": "What happened yesterday?"
+  },
+  {
+    "id": "word-00291",
+    "es": "primera",
+    "en": "first (feminine)",
+    "pos": "adjective",
+    "rank": 291,
+    "example_es": "Es mi primera clase.",
+    "example_en": "It is my first class."
+  },
+  {
+    "id": "word-00292",
+    "es": "genial",
+    "en": "great",
+    "pos": "adjective",
+    "rank": 292,
+    "example_es": "El café está genial.",
+    "example_en": "The coffee is great."
+  },
+  {
+    "id": "word-00293",
+    "es": "chico",
+    "en": "boy; young man",
+    "pos": "noun",
+    "rank": 293,
+    "example_es": "Ese chico es mi vecino.",
+    "example_en": "That young man is my neighbour."
+  },
+  {
+    "id": "word-00294",
+    "es": "supuesto",
+    "en": "assumed (in of course)",
+    "pos": "adjective",
+    "rank": 294,
+    "example_es": "Por supuesto, ven.",
+    "example_en": "Of course, come along."
+  },
+  {
+    "id": "word-00295",
+    "es": "hice",
+    "en": "I did; I made",
+    "pos": "verb",
+    "rank": 295,
+    "example_es": "Hice la cena.",
+    "example_en": "I made dinner."
+  },
+  {
+    "id": "word-00296",
+    "es": "pues",
+    "en": "well; then",
+    "pos": "conjunction",
+    "rank": 296,
+    "example_es": "Pues vamos.",
+    "example_en": "Well, let's go."
+  },
+  {
+    "id": "word-00297",
+    "es": "adiós",
+    "en": "goodbye",
+    "pos": "interjection",
+    "rank": 297,
+    "example_es": "Adiós, hasta mañana.",
+    "example_en": "Goodbye, see you tomorrow."
+  },
+  {
+    "id": "word-00298",
+    "es": "muchas",
+    "en": "many (feminine)",
+    "pos": "determiner",
+    "rank": 298,
+    "example_es": "Muchas gracias.",
+    "example_en": "Thank you very much."
+  },
+  {
+    "id": "word-00299",
+    "es": "personas",
+    "en": "people",
+    "pos": "noun",
+    "rank": 299,
+    "example_es": "Hay tres personas.",
+    "example_en": "There are three people."
+  },
+  {
+    "id": "word-00300",
+    "es": "señora",
+    "en": "Mrs; lady",
+    "pos": "noun",
+    "rank": 300,
+    "example_es": "La señora quiere agua.",
+    "example_en": "The lady wants water."
+  },
+  {
+    "id": "word-00301",
+    "es": "volver",
+    "en": "to return",
+    "pos": "verb",
+    "rank": 301,
+    "example_es": "Quiero volver mañana.",
+    "example_en": "I want to return tomorrow."
+  },
+  {
+    "id": "word-00302",
+    "es": "esas",
+    "en": "those",
+    "pos": "determiner",
+    "rank": 302,
+    "example_es": "Esas mesas están libres.",
+    "example_en": "Those tables are free."
+  },
+  {
+    "id": "word-00303",
+    "es": "quizá",
+    "en": "perhaps",
+    "pos": "adverb",
+    "rank": 303,
+    "example_es": "Quizá venga Ana.",
+    "example_en": "Perhaps Ana will come."
+  },
+  {
+    "id": "word-00304",
+    "es": "contra",
+    "en": "against",
+    "pos": "preposition",
+    "rank": 304,
+    "example_es": "La mesa está contra la pared.",
+    "example_en": "The table is against the wall."
+  },
+  {
+    "id": "word-00305",
+    "es": "camino",
+    "en": "path; way",
+    "pos": "noun",
+    "rank": 305,
+    "example_es": "Estoy de camino.",
+    "example_en": "I am on my way."
+  },
+  {
+    "id": "word-00306",
+    "es": "durante",
+    "en": "during; for",
+    "pos": "preposition",
+    "rank": 306,
+    "example_es": "Estudio durante una hora.",
+    "example_en": "I study for an hour."
+  },
+  {
+    "id": "word-00307",
+    "es": "hablando",
+    "en": "speaking",
+    "pos": "verb",
+    "rank": 307,
+    "example_es": "Estoy hablando con Ana.",
+    "example_en": "I am speaking with Ana."
+  },
+  {
+    "id": "word-00308",
+    "es": "manera",
+    "en": "way; manner",
+    "pos": "noun",
+    "rank": 308,
+    "example_es": "Hay otra manera.",
+    "example_en": "There is another way."
+  }
+]

@@ -1,0 +1,218 @@
+{
+  "id": "lesson-006",
+  "title": "Meeting people",
+  "items": [
+    {
+      "id": "lesson-006-item-01",
+      "es": "¿Cómo te llamas?",
+      "en": "What is your name?",
+      "example_es": "Hola, ¿cómo te llamas?",
+      "example_en": "Hello, what is your name?"
+    },
+    {
+      "id": "lesson-006-item-02",
+      "es": "Encantado",
+      "en": "Nice to meet you (male speaker)",
+      "example_es": "Soy Alex, encantado.",
+      "example_en": "I am Alex, nice to meet you."
+    },
+    {
+      "id": "lesson-006-item-03",
+      "es": "Encantada",
+      "en": "Nice to meet you (female speaker)",
+      "example_es": "Soy Ana, encantada.",
+      "example_en": "I am Ana, nice to meet you."
+    },
+    {
+      "id": "lesson-006-item-04",
+      "es": "¿De dónde eres?",
+      "en": "Where are you from?",
+      "example_es": "Y tú, ¿de dónde eres?",
+      "example_en": "And you, where are you from?"
+    },
+    {
+      "id": "lesson-006-item-05",
+      "es": "Soy de Estados Unidos",
+      "en": "I am from the United States",
+      "example_es": "Soy de Estados Unidos y estudio aquí.",
+      "example_en": "I am from the United States and study here."
+    },
+    {
+      "id": "lesson-006-item-06",
+      "es": "Estoy de intercambio",
+      "en": "I am on an exchange",
+      "example_es": "Estoy de intercambio en Madrid.",
+      "example_en": "I am on an exchange in Madrid."
+    },
+    {
+      "id": "lesson-006-item-07",
+      "es": "¿Qué estudias?",
+      "en": "What do you study?",
+      "example_es": "¿Qué estudias en la universidad?",
+      "example_en": "What do you study at university?"
+    },
+    {
+      "id": "lesson-006-item-08",
+      "es": "Estudio finanzas",
+      "en": "I study finance",
+      "example_es": "Estudio finanzas en Colorado.",
+      "example_en": "I study finance in Colorado."
+    },
+    {
+      "id": "lesson-006-item-09",
+      "es": "¿Dónde vives?",
+      "en": "Where do you live?",
+      "example_es": "¿Dónde vives ahora?",
+      "example_en": "Where do you live now?"
+    },
+    {
+      "id": "lesson-006-item-10",
+      "es": "Vivo cerca",
+      "en": "I live nearby",
+      "example_es": "Vivo cerca de la universidad.",
+      "example_en": "I live near the university."
+    },
+    {
+      "id": "lesson-006-item-11",
+      "es": "¿Te apetece un café?",
+      "en": "Do you fancy a coffee?",
+      "example_es": "Después de clase, ¿te apetece un café?",
+      "example_en": "After class, do you fancy a coffee?"
+    },
+    {
+      "id": "lesson-006-item-12",
+      "es": "Me gusta la música",
+      "en": "I like music",
+      "example_es": "Me gusta la música española.",
+      "example_en": "I like Spanish music."
+    },
+    {
+      "id": "lesson-006-item-13",
+      "es": "¿Tienes hermanos?",
+      "en": "Do you have siblings?",
+      "example_es": "¿Tienes hermanos o hermanas?",
+      "example_en": "Do you have brothers or sisters?"
+    },
+    {
+      "id": "lesson-006-item-14",
+      "es": "Tengo una hermana",
+      "en": "I have one sister",
+      "example_es": "Tengo una hermana pequeña.",
+      "example_en": "I have a younger sister."
+    },
+    {
+      "id": "lesson-006-item-15",
+      "es": "¿Me das tu número?",
+      "en": "Can you give me your number?",
+      "example_es": "Para quedar, ¿me das tu número?",
+      "example_en": "To meet up, can you give me your number?"
+    },
+    {
+      "id": "lesson-006-item-16",
+      "es": "Hablamos luego",
+      "en": "We will talk later",
+      "example_es": "Ahora tengo clase, hablamos luego.",
+      "example_en": "I have class now, we will talk later."
+    },
+    {
+      "id": "lesson-006-item-17",
+      "es": "Estoy aprendiendo español",
+      "en": "I am learning Spanish",
+      "example_es": "Estoy aprendiendo español poco a poco.",
+      "example_en": "I am learning Spanish little by little."
+    },
+    {
+      "id": "lesson-006-item-18",
+      "es": "Más despacio, por favor",
+      "en": "More slowly, please",
+      "example_es": "No entiendo, más despacio, por favor.",
+      "example_en": "I do not understand, more slowly, please."
+    },
+    {
+      "id": "lesson-006-item-19",
+      "es": "¿Puedes repetir?",
+      "en": "Can you repeat that?",
+      "example_es": "Perdona, ¿puedes repetir?",
+      "example_en": "Sorry, can you repeat that?"
+    },
+    {
+      "id": "lesson-006-item-20",
+      "es": "Nos vemos mañana",
+      "en": "See you tomorrow",
+      "example_es": "Me voy a casa, nos vemos mañana.",
+      "example_en": "I am going home, see you tomorrow."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "lesson-006-dialogue-01",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "Hola, ¿cómo te llamas?",
+          "en": "Hello, what is your name?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Me llamo Ana. ¿Y tú?",
+          "en": "My name is Ana. And you?"
+        },
+        {
+          "speaker": "Alex",
+          "es": "Alex. Estoy de intercambio.",
+          "en": "Alex. I am on an exchange."
+        },
+        {
+          "speaker": "Ana",
+          "es": "¿Qué estudias?",
+          "en": "What do you study?"
+        },
+        {
+          "speaker": "Alex",
+          "es": "Estudio finanzas. ¿Y tú?",
+          "en": "I study finance. And you?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Yo estudio historia.",
+          "en": "I study history."
+        }
+      ]
+    },
+    {
+      "id": "lesson-006-dialogue-02",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "¿Te apetece un café después de clase?",
+          "en": "Do you fancy a coffee after class?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, pero tengo poco tiempo.",
+          "en": "Yes, but I have little time."
+        },
+        {
+          "speaker": "Alex",
+          "es": "Hay un café cerca.",
+          "en": "There is a café nearby."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Perfecto, vamos allí.",
+          "en": "Perfect, let us go there."
+        },
+        {
+          "speaker": "Alex",
+          "es": "Estoy aprendiendo español. Habla despacio, por favor.",
+          "en": "I am learning Spanish. Speak slowly, please."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Claro, y puedes preguntar.",
+          "en": "Of course, and you can ask questions."
+        }
+      ]
+    }
+  ]
+}

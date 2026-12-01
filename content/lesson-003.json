@@ -1,0 +1,218 @@
+{
+  "id": "lesson-003",
+  "title": "Apartment",
+  "items": [
+    {
+      "id": "lesson-003-item-01",
+      "es": "el piso",
+      "en": "the flat",
+      "example_es": "Comparto un piso.",
+      "example_en": "I share a flat."
+    },
+    {
+      "id": "lesson-003-item-02",
+      "es": "la habitación",
+      "en": "the room",
+      "example_es": "Mi habitación es pequeña.",
+      "example_en": "My room is small."
+    },
+    {
+      "id": "lesson-003-item-03",
+      "es": "el alquiler",
+      "en": "the rent",
+      "example_es": "Pago el alquiler hoy.",
+      "example_en": "I pay the rent today."
+    },
+    {
+      "id": "lesson-003-item-04",
+      "es": "la fianza",
+      "en": "the deposit",
+      "example_es": "La fianza es de un mes.",
+      "example_en": "The deposit is one month."
+    },
+    {
+      "id": "lesson-003-item-05",
+      "es": "las llaves",
+      "en": "the keys",
+      "example_es": "Tengo las llaves.",
+      "example_en": "I have the keys."
+    },
+    {
+      "id": "lesson-003-item-06",
+      "es": "el contrato",
+      "en": "the contract",
+      "example_es": "Leo el contrato.",
+      "example_en": "I read the contract."
+    },
+    {
+      "id": "lesson-003-item-07",
+      "es": "la cocina",
+      "en": "the kitchen",
+      "example_es": "La cocina está limpia.",
+      "example_en": "The kitchen is clean."
+    },
+    {
+      "id": "lesson-003-item-08",
+      "es": "el baño",
+      "en": "the bathroom",
+      "example_es": "El baño está al fondo.",
+      "example_en": "The bathroom is at the end."
+    },
+    {
+      "id": "lesson-003-item-09",
+      "es": "la lavadora",
+      "en": "the washing machine",
+      "example_es": "Uso la lavadora hoy.",
+      "example_en": "I use the washing machine today."
+    },
+    {
+      "id": "lesson-003-item-10",
+      "es": "la calefacción",
+      "en": "the heating",
+      "example_es": "La calefacción no funciona.",
+      "example_en": "The heating does not work."
+    },
+    {
+      "id": "lesson-003-item-11",
+      "es": "el agua caliente",
+      "en": "the hot water",
+      "example_es": "No hay agua caliente.",
+      "example_en": "There is no hot water."
+    },
+    {
+      "id": "lesson-003-item-12",
+      "es": "los gastos",
+      "en": "the bills",
+      "example_es": "Los gastos están incluidos.",
+      "example_en": "The bills are included."
+    },
+    {
+      "id": "lesson-003-item-13",
+      "es": "el vecino",
+      "en": "the neighbour",
+      "example_es": "El vecino se llama Luis.",
+      "example_en": "The neighbour is called Luis."
+    },
+    {
+      "id": "lesson-003-item-14",
+      "es": "la ventana",
+      "en": "the window",
+      "example_es": "Abro la ventana.",
+      "example_en": "I open the window."
+    },
+    {
+      "id": "lesson-003-item-15",
+      "es": "No funciona",
+      "en": "It does not work",
+      "example_es": "La ducha no funciona.",
+      "example_en": "The shower does not work."
+    },
+    {
+      "id": "lesson-003-item-16",
+      "es": "¿Está incluido?",
+      "en": "Is it included?",
+      "example_es": "¿El agua está incluida?",
+      "example_en": "Is water included?"
+    },
+    {
+      "id": "lesson-003-item-17",
+      "es": "Busco habitación",
+      "en": "I am looking for a room",
+      "example_es": "Busco habitación en Madrid.",
+      "example_en": "I am looking for a room in Madrid."
+    },
+    {
+      "id": "lesson-003-item-18",
+      "es": "¿Puedo ver el piso?",
+      "en": "Can I see the flat?",
+      "example_es": "¿Puedo ver el piso mañana?",
+      "example_en": "Can I see the flat tomorrow?"
+    },
+    {
+      "id": "lesson-003-item-19",
+      "es": "Hay mucho ruido",
+      "en": "There is a lot of noise",
+      "example_es": "Por la noche hay mucho ruido.",
+      "example_en": "At night there is a lot of noise."
+    },
+    {
+      "id": "lesson-003-item-20",
+      "es": "Necesito ayuda",
+      "en": "I need help",
+      "example_es": "Necesito ayuda con la puerta.",
+      "example_en": "I need help with the door."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "lesson-003-dialogue-01",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "Hola, busco habitación.",
+          "en": "Hello, I am looking for a room."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Tenemos una libre.",
+          "en": "We have one available."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Cuánto cuesta al mes?",
+          "en": "How much does it cost a month?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Cuatrocientos euros, con gastos.",
+          "en": "Four hundred euros, with bills."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Puedo ver el piso mañana?",
+          "en": "Can I see the flat tomorrow?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Sí, a las cinco.",
+          "en": "Yes, at five."
+        }
+      ]
+    },
+    {
+      "id": "lesson-003-dialogue-02",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "La ducha no tiene agua caliente.",
+          "en": "The shower has no hot water."
+        },
+        {
+          "speaker": "Ana",
+          "es": "¿Y la cocina?",
+          "en": "And the kitchen?"
+        },
+        {
+          "speaker": "Alex",
+          "es": "En la cocina tampoco hay.",
+          "en": "There is none in the kitchen either."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Voy a llamar al casero.",
+          "en": "I am going to call the landlord."
+        },
+        {
+          "speaker": "Alex",
+          "es": "Gracias, estoy en casa hoy.",
+          "en": "Thanks, I am at home today."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Vale, te aviso luego.",
+          "en": "OK, I will let you know later."
+        }
+      ]
+    }
+  ]
+}

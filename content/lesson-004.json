@@ -1,0 +1,218 @@
+{
+  "id": "lesson-004",
+  "title": "At the bank",
+  "items": [
+    {
+      "id": "lesson-004-item-01",
+      "es": "el banco",
+      "en": "the bank",
+      "example_es": "El banco abre a las nueve.",
+      "example_en": "The bank opens at nine."
+    },
+    {
+      "id": "lesson-004-item-02",
+      "es": "la cuenta bancaria",
+      "en": "the bank account",
+      "example_es": "Necesito una cuenta bancaria.",
+      "example_en": "I need a bank account."
+    },
+    {
+      "id": "lesson-004-item-03",
+      "es": "la tarjeta",
+      "en": "the card",
+      "example_es": "Mi tarjeta está aquí.",
+      "example_en": "My card is here."
+    },
+    {
+      "id": "lesson-004-item-04",
+      "es": "el efectivo",
+      "en": "the cash",
+      "example_es": "Necesito efectivo.",
+      "example_en": "I need cash."
+    },
+    {
+      "id": "lesson-004-item-05",
+      "es": "el cajero",
+      "en": "the cash machine",
+      "example_es": "Hay un cajero fuera.",
+      "example_en": "There is a cash machine outside."
+    },
+    {
+      "id": "lesson-004-item-06",
+      "es": "la transferencia",
+      "en": "the transfer",
+      "example_es": "Hago una transferencia.",
+      "example_en": "I make a transfer."
+    },
+    {
+      "id": "lesson-004-item-07",
+      "es": "la comisión",
+      "en": "the fee",
+      "example_es": "¿Hay comisión?",
+      "example_en": "Is there a fee?"
+    },
+    {
+      "id": "lesson-004-item-08",
+      "es": "el pasaporte",
+      "en": "the passport",
+      "example_es": "Traigo mi pasaporte.",
+      "example_en": "I bring my passport."
+    },
+    {
+      "id": "lesson-004-item-09",
+      "es": "el documento",
+      "en": "the document",
+      "example_es": "Falta un documento.",
+      "example_en": "A document is missing."
+    },
+    {
+      "id": "lesson-004-item-10",
+      "es": "la firma",
+      "en": "the signature",
+      "example_es": "Aquí va mi firma.",
+      "example_en": "My signature goes here."
+    },
+    {
+      "id": "lesson-004-item-11",
+      "es": "el saldo",
+      "en": "the balance",
+      "example_es": "Quiero ver el saldo.",
+      "example_en": "I want to see the balance."
+    },
+    {
+      "id": "lesson-004-item-12",
+      "es": "el recibo",
+      "en": "the receipt",
+      "example_es": "Guardo el recibo.",
+      "example_en": "I keep the receipt."
+    },
+    {
+      "id": "lesson-004-item-13",
+      "es": "sacar dinero",
+      "en": "to withdraw money",
+      "example_es": "Quiero sacar dinero.",
+      "example_en": "I want to withdraw money."
+    },
+    {
+      "id": "lesson-004-item-14",
+      "es": "ingresar dinero",
+      "en": "to deposit money",
+      "example_es": "Voy a ingresar dinero.",
+      "example_en": "I am going to deposit money."
+    },
+    {
+      "id": "lesson-004-item-15",
+      "es": "abrir una cuenta",
+      "en": "to open an account",
+      "example_es": "Quiero abrir una cuenta.",
+      "example_en": "I want to open an account."
+    },
+    {
+      "id": "lesson-004-item-16",
+      "es": "Mi tarjeta no funciona",
+      "en": "My card does not work",
+      "example_es": "Perdona, mi tarjeta no funciona.",
+      "example_en": "Excuse me, my card does not work."
+    },
+    {
+      "id": "lesson-004-item-17",
+      "es": "¿Hay gastos mensuales?",
+      "en": "Are there monthly fees?",
+      "example_es": "¿Esta cuenta tiene gastos mensuales?",
+      "example_en": "Does this account have monthly fees?"
+    },
+    {
+      "id": "lesson-004-item-18",
+      "es": "Tengo una cita",
+      "en": "I have an appointment",
+      "example_es": "Tengo una cita a las diez.",
+      "example_en": "I have an appointment at ten."
+    },
+    {
+      "id": "lesson-004-item-19",
+      "es": "¿Dónde firmo?",
+      "en": "Where do I sign?",
+      "example_es": "Todo está bien, ¿dónde firmo?",
+      "example_en": "Everything is fine, where do I sign?"
+    },
+    {
+      "id": "lesson-004-item-20",
+      "es": "Quiero cancelar la tarjeta",
+      "en": "I want to cancel the card",
+      "example_es": "He perdido la cartera y quiero cancelar la tarjeta.",
+      "example_en": "I have lost my wallet and want to cancel the card."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "lesson-004-dialogue-01",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "Quiero abrir una cuenta.",
+          "en": "I want to open an account."
+        },
+        {
+          "speaker": "Ana",
+          "es": "¿Tienes una cita?",
+          "en": "Do you have an appointment?"
+        },
+        {
+          "speaker": "Alex",
+          "es": "Sí, a las diez.",
+          "en": "Yes, at ten."
+        },
+        {
+          "speaker": "Ana",
+          "es": "¿Traes el pasaporte?",
+          "en": "Have you brought your passport?"
+        },
+        {
+          "speaker": "Alex",
+          "es": "Sí, aquí está.",
+          "en": "Yes, here it is."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Bien, vamos a ver los documentos.",
+          "en": "Good, let us look at the documents."
+        }
+      ]
+    },
+    {
+      "id": "lesson-004-dialogue-02",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "es": "Mi tarjeta no funciona en el cajero.",
+          "en": "My card does not work in the cash machine."
+        },
+        {
+          "speaker": "Ana",
+          "es": "¿Puedes pagar en las tiendas?",
+          "en": "Can you pay in shops?"
+        },
+        {
+          "speaker": "Alex",
+          "es": "Sí, en las tiendas funciona.",
+          "en": "Yes, it works in shops."
+        },
+        {
+          "speaker": "Ana",
+          "es": "Vamos a comprobar la tarjeta.",
+          "en": "Let us check the card."
+        },
+        {
+          "speaker": "Alex",
+          "es": "¿Tiene algún coste?",
+          "en": "Does it cost anything?"
+        },
+        {
+          "speaker": "Ana",
+          "es": "Primero vemos el problema.",
+          "en": "First we look at the problem."
+        }
+      ]
+    }
+  ]
+}
